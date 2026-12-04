@@ -1,0 +1,601 @@
+Order_ID,Order_Date,Province,Category,Product,Quantity,Unit_Price_ZAR,Discount_Rate,Shipping_ZAR,Revenue_ZAR,Estimated_Cost_ZAR,Estimated_Profit_ZAR,Sales_Channel,Payment_Method,Customer_Type
+ORD-10001,2025-02-02,Limpopo,Electronics,Bluetooth Speaker,2,699,0.15,0,1188.3,777.76,410.54,Mobile App,Card,Returning
+ORD-10002,2025-10-10,Western Cape,Fashion,Jacket,1,999,0.0,75,1074.0,596.59,477.41,Website,Card,New
+ORD-10003,2025-08-27,Free State,Books,Children's Book,1,180,0.05,50,221.0,123.22,97.78,Marketplace,Instant EFT,Returning
+ORD-10004,2025-06-10,Gauteng,Beauty,Hair Dryer,1,699,0.1,0,629.1,495.37,133.73,Marketplace,Card,Returning
+ORD-10005,2025-06-08,Gauteng,Books,Study Guide,4,350,0.1,99,1359.0,820.23,538.77,Mobile App,Cash on Delivery,Returning
+ORD-10006,2025-11-10,KwaZulu-Natal,Electronics,Wireless Headphones,2,899,0.0,50,1848.0,1292.08,555.92,Mobile App,Instant EFT,Returning
+ORD-10007,2025-02-01,Limpopo,Home & Kitchen,Coffee Maker,4,1299,0.0,50,5246.0,3748.0,1498.0,Website,Card,Returning
+ORD-10008,2025-09-12,Eastern Cape,Fashion,Jacket,4,999,0.1,0,3596.4,2231.46,1364.94,Website,Card,New
+ORD-10009,2025-03-15,Free State,Fashion,T-shirt,2,249,0.05,50,523.1,386.71,136.39,Marketplace,Cash on Delivery,Returning
+ORD-10010,2025-02-04,Eastern Cape,Books,Business Book,1,420,0.15,75,432.0,219.74,212.26,Mobile App,Card,Returning
+ORD-10011,2025-07-12,Western Cape,Sports & Outdoors,Dumbbell Set,1,799,0.0,0,799.0,622.6,176.4,Website,Digital Wallet,Returning
+ORD-10012,2025-12-23,Mpumalanga,Fashion,Denim Jeans,3,599,0.0,0,1797.0,1353.55,443.45,Marketplace,Instant EFT,Returning
+ORD-10013,2025-09-26,Gauteng,Electronics,Laptop,3,12999,0.0,0,38997.0,20802.21,18194.79,Marketplace,Instant EFT,New
+ORD-10014,2025-10-05,KwaZulu-Natal,Sports & Outdoors,Yoga Mat,1,299,0.15,75,329.15,209.75,119.4,Website,Cash on Delivery,Returning
+ORD-10015,2025-09-19,Mpumalanga,Electronics,Laptop,1,12999,0.05,0,12349.05,9242.31,3106.74,Mobile App,Instant EFT,Returning
+ORD-10016,2025-10-14,Gauteng,Fashion,Denim Jeans,2,599,0.2,0,958.4,898.35,60.05,Mobile App,Card,Returning
+ORD-10017,2025-07-07,Eastern Cape,Electronics,Smartphone,1,6999,0.2,50,5649.2,3903.58,1745.62,Mobile App,Cash on Delivery,Returning
+ORD-10018,2025-02-16,Free State,Fashion,Sneakers,2,1199,0.1,50,2208.2,1498.87,709.33,Mobile App,Digital Wallet,New
+ORD-10019,2025-11-03,Western Cape,Electronics,Bluetooth Speaker,1,699,0.0,50,749.0,437.77,311.23,Website,Instant EFT,Returning
+ORD-10020,2025-06-14,Gauteng,Home & Kitchen,Air Fryer,1,1799,0.0,50,1849.0,1200.11,648.89,Website,Card,New
+ORD-10021,2025-07-02,Eastern Cape,Home & Kitchen,Bedding Set,1,899,0.1,50,859.1,587.33,271.77,Mobile App,Card,Returning
+ORD-10022,2025-05-16,Eastern Cape,Sports & Outdoors,Camping Tent,4,2499,0.05,75,9571.2,6482.17,3089.03,Mobile App,Cash on Delivery,New
+ORD-10023,2025-03-08,Gauteng,Electronics,Bluetooth Speaker,1,699,0.0,75,774.0,366.15,407.85,Website,Card,New
+ORD-10024,2025-12-05,Limpopo,Sports & Outdoors,Water Bottle,1,149,0.0,99,248.0,116.04,131.96,Mobile App,Card,New
+ORD-10025,2025-10-13,Limpopo,Fashion,T-shirt,2,249,0.0,50,548.0,280.16,267.84,Mobile App,Card,New
+ORD-10026,2025-08-24,Gauteng,Sports & Outdoors,Camping Tent,5,2499,0.05,50,11920.25,7772.75,4147.5,Marketplace,Digital Wallet,New
+ORD-10027,2025-05-27,Gauteng,Beauty,Skincare Set,1,549,0.0,0,549.0,327.17,221.83,Website,Digital Wallet,New
+ORD-10028,2025-10-28,Western Cape,Home & Kitchen,Bedding Set,2,899,0.0,75,1873.0,1248.27,624.73,Website,Cash on Delivery,Returning
+ORD-10029,2025-07-19,Limpopo,Electronics,Smart Watch,2,1899,0.0,99,3897.0,2473.43,1423.57,Marketplace,Instant EFT,Returning
+ORD-10030,2025-06-11,North West,Home & Kitchen,Coffee Maker,3,1299,0.0,50,3947.0,2955.9,991.1,Mobile App,Instant EFT,New
+ORD-10031,2025-06-14,KwaZulu-Natal,Electronics,Wireless Headphones,1,899,0.0,75,974.0,469.19,504.81,Marketplace,Card,New
+ORD-10032,2025-03-24,Gauteng,Beauty,Perfume,2,899,0.2,99,1537.4,1271.87,265.53,Mobile App,Card,Returning
+ORD-10033,2025-02-03,Free State,Beauty,Hair Dryer,1,699,0.1,99,728.1,542.42,185.68,Mobile App,Instant EFT,Returning
+ORD-10034,2025-07-22,Gauteng,Beauty,Body Lotion,2,159,0.0,50,368.0,246.84,121.16,Website,Card,Returning
+ORD-10035,2025-11-21,Western Cape,Books,Business Book,3,420,0.0,75,1335.0,667.31,667.69,Mobile App,Cash on Delivery,Returning
+ORD-10036,2025-01-24,Western Cape,Electronics,Laptop,1,12999,0.1,75,11774.1,9466.22,2307.88,Mobile App,Cash on Delivery,Returning
+ORD-10037,2025-11-10,Gauteng,Electronics,Wireless Headphones,3,899,0.0,50,2747.0,2030.48,716.52,Mobile App,Instant EFT,New
+ORD-10038,2025-10-30,Eastern Cape,Electronics,Smart Watch,3,1899,0.0,50,5747.0,3369.52,2377.48,Marketplace,Card,Returning
+ORD-10039,2025-04-12,Mpumalanga,Electronics,Smart Watch,1,1899,0.1,50,1759.1,1055.03,704.07,Marketplace,Digital Wallet,New
+ORD-10040,2025-08-19,KwaZulu-Natal,Books,Programming Book,2,650,0.05,0,1235.0,799.5,435.5,Website,Digital Wallet,Returning
+ORD-10041,2025-03-02,Gauteng,Electronics,Laptop,1,12999,0.05,75,12424.05,8587.43,3836.62,Website,Card,Returning
+ORD-10042,2025-10-04,Gauteng,Sports & Outdoors,Yoga Mat,1,299,0.0,75,374.0,206.28,167.72,Marketplace,Instant EFT,Returning
+ORD-10043,2025-09-13,Gauteng,Electronics,Smartphone,1,6999,0.15,75,6024.15,4437.23,1586.92,Website,Instant EFT,Returning
+ORD-10044,2025-05-10,Western Cape,Books,Business Book,2,420,0.1,50,806.0,459.05,346.95,Marketplace,Cash on Delivery,New
+ORD-10045,2025-01-25,KwaZulu-Natal,Books,Study Guide,1,350,0.0,0,350.0,187.96,162.04,Marketplace,Card,New
+ORD-10046,2025-12-21,Western Cape,Home & Kitchen,Bedding Set,1,899,0.0,75,974.0,515.87,458.13,Website,Card,New
+ORD-10047,2025-06-12,Gauteng,Fashion,Denim Jeans,1,599,0.0,50,649.0,363.36,285.64,Marketplace,Card,Returning
+ORD-10048,2025-11-22,Western Cape,Beauty,Hair Dryer,3,699,0.0,75,2172.0,1214.89,957.11,Website,Card,Returning
+ORD-10049,2025-09-05,Western Cape,Books,Fiction Novel,1,220,0.1,99,297.0,114.93,182.07,Website,Card,New
+ORD-10050,2025-10-12,Gauteng,Electronics,Wireless Headphones,1,899,0.05,75,929.05,468.59,460.46,Website,Instant EFT,Returning
+ORD-10051,2025-10-05,Mpumalanga,Home & Kitchen,Bedding Set,3,899,0.15,75,2367.45,2092.9,274.55,Website,Digital Wallet,Returning
+ORD-10052,2025-03-13,Western Cape,Sports & Outdoors,Yoga Mat,1,299,0.1,50,319.1,161.55,157.55,Mobile App,Card,Returning
+ORD-10053,2025-05-13,Gauteng,Fashion,Denim Jeans,1,599,0.1,99,638.1,403.96,234.14,Mobile App,Cash on Delivery,New
+ORD-10054,2025-06-20,Gauteng,Electronics,Wireless Headphones,2,899,0.0,0,1798.0,1399.21,398.79,Mobile App,Digital Wallet,New
+ORD-10055,2025-07-01,KwaZulu-Natal,Electronics,Laptop,3,12999,0.05,75,37122.15,23267.03,13855.12,Mobile App,Card,New
+ORD-10056,2025-01-16,KwaZulu-Natal,Sports & Outdoors,Water Bottle,1,149,0.05,75,216.55,98.92,117.63,Website,Cash on Delivery,New
+ORD-10057,2025-07-19,Western Cape,Beauty,Hair Dryer,2,699,0.1,0,1258.2,1016.3,241.9,Marketplace,Card,Returning
+ORD-10058,2025-02-26,KwaZulu-Natal,Fashion,T-shirt,1,249,0.15,99,310.65,141.03,169.62,Website,Instant EFT,New
+ORD-10059,2025-09-29,Gauteng,Sports & Outdoors,Water Bottle,1,149,0.0,50,199.0,106.21,92.79,Mobile App,Cash on Delivery,New
+ORD-10060,2025-09-07,Eastern Cape,Beauty,Body Lotion,2,159,0.0,0,318.0,182.26,135.74,Marketplace,Cash on Delivery,Returning
+ORD-10061,2025-12-03,Eastern Cape,Electronics,Smartphone,1,6999,0.1,75,6374.1,4696.73,1677.37,Marketplace,Card,New
+ORD-10062,2025-09-29,Western Cape,Home & Kitchen,Desk Lamp,4,399,0.0,0,1596.0,897.51,698.49,Website,Card,Returning
+ORD-10063,2025-05-14,Eastern Cape,Fashion,Sneakers,1,1199,0.0,0,1199.0,681.39,517.61,Mobile App,Digital Wallet,New
+ORD-10064,2025-12-20,KwaZulu-Natal,Fashion,Handbag,1,799,0.0,50,849.0,438.48,410.52,Mobile App,Digital Wallet,Returning
+ORD-10065,2025-05-30,Gauteng,Fashion,Denim Jeans,3,599,0.15,0,1527.45,998.82,528.63,Marketplace,Digital Wallet,Returning
+ORD-10066,2025-04-29,Gauteng,Home & Kitchen,Blender,1,699,0.15,0,594.15,392.62,201.53,Mobile App,Instant EFT,New
+ORD-10067,2025-11-27,Mpumalanga,Home & Kitchen,Bedding Set,1,899,0.0,0,899.0,687.56,211.44,Website,Cash on Delivery,Returning
+ORD-10068,2025-05-16,Gauteng,Sports & Outdoors,Camping Tent,1,2499,0.0,50,2549.0,1458.83,1090.17,Marketplace,Card,Returning
+ORD-10069,2025-01-28,Eastern Cape,Sports & Outdoors,Dumbbell Set,1,799,0.05,99,858.05,599.95,258.1,Website,Card,New
+ORD-10070,2025-06-21,Limpopo,Home & Kitchen,Desk Lamp,2,399,0.05,0,758.1,612.53,145.57,Mobile App,Card,New
+ORD-10071,2025-10-18,Western Cape,Books,Programming Book,2,650,0.0,99,1399.0,784.68,614.32,Website,Card,New
+ORD-10072,2025-03-11,KwaZulu-Natal,Fashion,Sneakers,1,1199,0.05,75,1214.05,769.61,444.44,Website,Digital Wallet,Returning
+ORD-10073,2025-06-18,Gauteng,Books,Study Guide,1,350,0.0,75,425.0,201.29,223.71,Mobile App,Instant EFT,Returning
+ORD-10074,2025-02-17,North West,Fashion,Denim Jeans,2,599,0.0,50,1248.0,663.15,584.85,Marketplace,Card,New
+ORD-10075,2025-09-08,Gauteng,Home & Kitchen,Bedding Set,4,899,0.0,75,3671.0,2311.95,1359.05,Mobile App,Card,Returning
+ORD-10076,2025-06-23,Free State,Fashion,Denim Jeans,1,599,0.1,99,638.1,428.23,209.87,Marketplace,Card,Returning
+ORD-10077,2025-05-01,Northern Cape,Home & Kitchen,Blender,1,699,0.2,50,609.2,494.29,114.91,Website,Cash on Delivery,Returning
+ORD-10078,2025-03-24,Western Cape,Sports & Outdoors,Camping Tent,1,2499,0.05,0,2374.05,1359.08,1014.97,Website,Card,Returning
+ORD-10079,2025-07-26,KwaZulu-Natal,Beauty,Makeup Kit,1,499,0.0,0,499.0,346.13,152.87,Website,Cash on Delivery,Returning
+ORD-10080,2025-09-02,Gauteng,Fashion,T-shirt,1,249,0.0,50,299.0,174.89,124.11,Mobile App,Digital Wallet,New
+ORD-10081,2025-12-10,Free State,Home & Kitchen,Blender,2,699,0.0,0,1398.0,872.37,525.63,Marketplace,Card,Returning
+ORD-10082,2025-06-09,Mpumalanga,Home & Kitchen,Coffee Maker,1,1299,0.15,50,1154.15,889.0,265.15,Marketplace,Card,Returning
+ORD-10083,2025-02-28,Western Cape,Electronics,Laptop,4,12999,0.15,75,44271.6,33535.24,10736.36,Marketplace,Cash on Delivery,Returning
+ORD-10084,2025-10-31,Western Cape,Electronics,Bluetooth Speaker,2,699,0.0,0,1398.0,1023.58,374.42,Website,Instant EFT,Returning
+ORD-10085,2025-08-18,Mpumalanga,Electronics,Smartphone,1,6999,0.1,0,6299.1,4349.29,1949.81,Marketplace,Card,Returning
+ORD-10086,2025-09-13,Northern Cape,Electronics,Wireless Headphones,1,899,0.0,0,899.0,499.74,399.26,Mobile App,Digital Wallet,Returning
+ORD-10087,2025-02-05,Limpopo,Fashion,Jacket,2,999,0.0,50,2048.0,1299.1,748.9,Marketplace,Card,Returning
+ORD-10088,2025-04-25,Eastern Cape,Beauty,Body Lotion,5,159,0.2,99,735.0,479.2,255.8,Mobile App,Card,Returning
+ORD-10089,2025-10-08,Western Cape,Fashion,Denim Jeans,2,599,0.0,50,1248.0,723.12,524.88,Mobile App,Cash on Delivery,Returning
+ORD-10090,2025-10-31,Eastern Cape,Sports & Outdoors,Yoga Mat,2,299,0.15,0,508.3,393.96,114.34,Website,Cash on Delivery,New
+ORD-10091,2025-06-08,Gauteng,Electronics,Smartphone,1,6999,0.1,0,6299.1,3906.73,2392.37,Website,Instant EFT,Returning
+ORD-10092,2025-10-21,Mpumalanga,Sports & Outdoors,Yoga Mat,2,299,0.1,0,538.2,427.93,110.27,Website,Card,Returning
+ORD-10093,2025-11-04,Western Cape,Beauty,Makeup Kit,1,499,0.0,0,499.0,282.35,216.65,Website,Cash on Delivery,New
+ORD-10094,2025-05-22,Gauteng,Sports & Outdoors,Dumbbell Set,1,799,0.2,50,689.2,597.27,91.93,Website,Instant EFT,Returning
+ORD-10095,2025-11-24,Northern Cape,Sports & Outdoors,Dumbbell Set,1,799,0.05,50,809.05,587.6,221.45,Website,Cash on Delivery,Returning
+ORD-10096,2025-04-16,Eastern Cape,Electronics,Wireless Headphones,1,899,0.05,75,929.05,660.69,268.36,Mobile App,Card,Returning
+ORD-10097,2025-03-29,KwaZulu-Natal,Fashion,T-shirt,2,249,0.0,0,498.0,286.45,211.55,Mobile App,Instant EFT,New
+ORD-10098,2025-09-07,North West,Home & Kitchen,Coffee Maker,1,1299,0.15,0,1104.15,748.15,356.0,Mobile App,Card,Returning
+ORD-10099,2025-08-21,KwaZulu-Natal,Electronics,Smartphone,1,6999,0.0,0,6999.0,5204.97,1794.03,Website,Card,New
+ORD-10100,2025-02-21,Western Cape,Fashion,T-shirt,1,249,0.0,99,348.0,189.67,158.33,Website,Instant EFT,New
+ORD-10101,2025-10-31,Gauteng,Electronics,Wireless Headphones,2,899,0.0,50,1848.0,1400.89,447.11,Marketplace,Cash on Delivery,Returning
+ORD-10102,2025-03-14,Gauteng,Fashion,Sneakers,1,1199,0.2,99,1058.2,778.93,279.27,Mobile App,Cash on Delivery,New
+ORD-10103,2025-10-21,Western Cape,Books,Children's Book,1,180,0.05,0,171.0,134.14,36.86,Website,Card,New
+ORD-10104,2025-01-03,KwaZulu-Natal,Fashion,Denim Jeans,1,599,0.0,50,649.0,362.76,286.24,Mobile App,Digital Wallet,Returning
+ORD-10105,2025-10-18,Western Cape,Home & Kitchen,Coffee Maker,2,1299,0.05,0,2468.1,1463.13,1004.97,Website,Card,New
+ORD-10106,2025-10-15,Eastern Cape,Fashion,Jacket,1,999,0.05,99,1048.05,674.65,373.4,Mobile App,Card,Returning
+ORD-10107,2025-10-12,KwaZulu-Natal,Electronics,Smart Watch,1,1899,0.15,75,1689.15,1265.29,423.86,Mobile App,Card,New
+ORD-10108,2025-08-31,Gauteng,Beauty,Body Lotion,3,159,0.05,50,503.15,357.02,146.13,Mobile App,Card,Returning
+ORD-10109,2025-06-22,Western Cape,Home & Kitchen,Air Fryer,1,1799,0.1,99,1718.1,1335.7,382.4,Mobile App,Instant EFT,Returning
+ORD-10110,2025-09-15,Gauteng,Home & Kitchen,Coffee Maker,3,1299,0.0,50,3947.0,3021.57,925.43,Website,Cash on Delivery,Returning
+ORD-10111,2025-04-12,KwaZulu-Natal,Fashion,Handbag,1,799,0.0,50,849.0,597.11,251.89,Mobile App,Cash on Delivery,New
+ORD-10112,2025-10-12,Gauteng,Home & Kitchen,Coffee Maker,1,1299,0.1,75,1244.1,689.02,555.08,Website,Instant EFT,New
+ORD-10113,2025-07-22,Western Cape,Home & Kitchen,Desk Lamp,1,399,0.0,50,449.0,291.4,157.6,Website,Card,Returning
+ORD-10114,2025-06-17,Free State,Electronics,Smartphone,2,6999,0.15,0,11898.3,9224.63,2673.67,Mobile App,Card,Returning
+ORD-10115,2025-07-04,Northern Cape,Books,Study Guide,2,350,0.0,75,775.0,385.39,389.61,Marketplace,Card,Returning
+ORD-10116,2025-07-27,Gauteng,Sports & Outdoors,Yoga Mat,1,299,0.05,50,334.05,160.39,173.66,Marketplace,Instant EFT,Returning
+ORD-10117,2025-01-14,Free State,Fashion,T-shirt,1,249,0.2,75,274.2,192.66,81.54,Website,Cash on Delivery,Returning
+ORD-10118,2025-02-21,Mpumalanga,Books,Programming Book,1,650,0.1,99,684.0,457.12,226.88,Mobile App,Instant EFT,Returning
+ORD-10119,2025-03-31,Western Cape,Fashion,Handbag,1,799,0.0,50,849.0,608.82,240.18,Website,Card,Returning
+ORD-10120,2025-02-11,KwaZulu-Natal,Electronics,Smartphone,1,6999,0.0,99,7098.0,5417.72,1680.28,Marketplace,Card,Returning
+ORD-10121,2025-06-10,Gauteng,Electronics,Smartphone,1,6999,0.0,75,7074.0,4006.83,3067.17,Mobile App,Digital Wallet,Returning
+ORD-10122,2025-09-01,Limpopo,Home & Kitchen,Air Fryer,3,1799,0.2,50,4367.6,4133.46,234.14,Website,Card,New
+ORD-10123,2025-08-27,Western Cape,Beauty,Skincare Set,1,549,0.0,0,549.0,388.52,160.48,Mobile App,Instant EFT,Returning
+ORD-10124,2025-06-21,Gauteng,Books,Fiction Novel,1,220,0.0,50,270.0,171.3,98.7,Mobile App,Instant EFT,Returning
+ORD-10125,2025-11-09,Western Cape,Home & Kitchen,Desk Lamp,1,399,0.05,99,478.05,256.13,221.92,Website,Instant EFT,New
+ORD-10126,2025-07-26,North West,Home & Kitchen,Bedding Set,1,899,0.1,75,884.1,667.61,216.49,Mobile App,Cash on Delivery,Returning
+ORD-10127,2025-01-29,KwaZulu-Natal,Fashion,Jacket,2,999,0.2,50,1648.4,1421.59,226.81,Website,Card,Returning
+ORD-10128,2025-10-07,Western Cape,Electronics,Smart Watch,2,1899,0.0,99,3897.0,2244.13,1652.87,Website,Instant EFT,Returning
+ORD-10129,2025-07-29,Gauteng,Books,Children's Book,1,180,0.0,75,255.0,101.8,153.2,Mobile App,Digital Wallet,Returning
+ORD-10130,2025-08-20,Western Cape,Home & Kitchen,Air Fryer,1,1799,0.0,75,1874.0,968.19,905.81,Website,Card,Returning
+ORD-10131,2025-07-26,Western Cape,Beauty,Hair Dryer,3,699,0.0,0,2097.0,1345.32,751.68,Marketplace,Card,New
+ORD-10132,2025-07-22,Western Cape,Electronics,Smart Watch,3,1899,0.0,50,5747.0,3509.41,2237.59,Website,Card,Returning
+ORD-10133,2025-02-03,Gauteng,Beauty,Skincare Set,2,549,0.05,99,1142.1,830.35,311.75,Marketplace,Digital Wallet,Returning
+ORD-10134,2025-07-24,Limpopo,Fashion,Handbag,1,799,0.0,50,849.0,530.19,318.81,Mobile App,Instant EFT,Returning
+ORD-10135,2025-10-18,Mpumalanga,Electronics,Smart Watch,3,1899,0.15,50,4892.45,3557.39,1335.06,Marketplace,Cash on Delivery,Returning
+ORD-10136,2025-04-21,Gauteng,Home & Kitchen,Coffee Maker,4,1299,0.0,0,5196.0,2780.2,2415.8,Mobile App,Card,New
+ORD-10137,2025-08-09,Free State,Fashion,Sneakers,2,1199,0.0,99,2497.0,1334.28,1162.72,Website,Cash on Delivery,New
+ORD-10138,2025-01-12,Eastern Cape,Sports & Outdoors,Water Bottle,1,149,0.0,50,199.0,87.28,111.72,Marketplace,Card,Returning
+ORD-10139,2025-05-07,Limpopo,Beauty,Hair Dryer,3,699,0.0,0,2097.0,1203.84,893.16,Website,Instant EFT,Returning
+ORD-10140,2025-06-09,KwaZulu-Natal,Sports & Outdoors,Running Shoes,1,1399,0.0,0,1399.0,876.63,522.37,Mobile App,Card,New
+ORD-10141,2025-12-25,Western Cape,Sports & Outdoors,Dumbbell Set,2,799,0.2,0,1278.4,1134.18,144.22,Website,Card,Returning
+ORD-10142,2025-03-20,Eastern Cape,Electronics,Smart Watch,1,1899,0.0,75,1974.0,1435.6,538.4,Website,Card,New
+ORD-10143,2025-04-11,Limpopo,Fashion,T-shirt,1,249,0.0,75,324.0,155.32,168.68,Marketplace,Card,New
+ORD-10144,2025-05-30,Gauteng,Electronics,Smartphone,2,6999,0.1,75,12673.2,8107.53,4565.67,Website,Digital Wallet,Returning
+ORD-10145,2025-12-29,Gauteng,Sports & Outdoors,Dumbbell Set,2,799,0.1,75,1513.2,1014.28,498.92,Website,Cash on Delivery,Returning
+ORD-10146,2025-11-08,Mpumalanga,Home & Kitchen,Coffee Maker,2,1299,0.1,0,2338.2,1690.64,647.56,Mobile App,Card,New
+ORD-10147,2025-01-13,Western Cape,Home & Kitchen,Desk Lamp,3,399,0.15,50,1067.45,681.11,386.34,Website,Cash on Delivery,Returning
+ORD-10148,2025-03-27,Limpopo,Books,Business Book,2,420,0.15,50,764.0,652.28,111.72,Marketplace,Card,Returning
+ORD-10149,2025-10-27,Gauteng,Fashion,T-shirt,1,249,0.1,50,274.1,179.34,94.76,Website,Digital Wallet,Returning
+ORD-10150,2025-01-22,Western Cape,Home & Kitchen,Desk Lamp,2,399,0.1,50,768.2,517.79,250.41,Website,Card,Returning
+ORD-10151,2025-11-09,Gauteng,Fashion,Handbag,1,799,0.0,0,799.0,595.51,203.49,Marketplace,Card,Returning
+ORD-10152,2025-04-13,Eastern Cape,Sports & Outdoors,Water Bottle,1,149,0.05,0,141.55,114.61,26.94,Mobile App,Card,New
+ORD-10153,2025-12-01,Eastern Cape,Home & Kitchen,Coffee Maker,2,1299,0.0,99,2697.0,1899.28,797.72,Mobile App,Instant EFT,New
+ORD-10154,2025-04-18,Western Cape,Home & Kitchen,Blender,1,699,0.2,0,559.2,401.97,157.23,Marketplace,Digital Wallet,New
+ORD-10155,2025-06-08,Gauteng,Electronics,Smartphone,5,6999,0.0,75,35070.0,23937.88,11132.12,Website,Cash on Delivery,Returning
+ORD-10156,2025-08-30,Mpumalanga,Home & Kitchen,Air Fryer,2,1799,0.1,0,3238.2,2616.14,622.06,Mobile App,Card,Returning
+ORD-10157,2025-02-16,Gauteng,Electronics,Smart Watch,3,1899,0.0,75,5772.0,3418.16,2353.84,Mobile App,Cash on Delivery,New
+ORD-10158,2025-07-23,Gauteng,Beauty,Perfume,4,899,0.0,75,3671.0,2440.56,1230.44,Mobile App,Card,Returning
+ORD-10159,2025-07-04,KwaZulu-Natal,Electronics,Smartphone,2,6999,0.1,0,12598.2,8088.26,4509.94,Website,Card,Returning
+ORD-10160,2025-10-14,Western Cape,Beauty,Makeup Kit,1,499,0.1,50,499.1,339.88,159.22,Mobile App,Cash on Delivery,Returning
+ORD-10161,2025-12-30,North West,Home & Kitchen,Desk Lamp,2,399,0.1,99,817.2,517.35,299.85,Website,Instant EFT,Returning
+ORD-10162,2025-08-31,Western Cape,Books,Fiction Novel,1,220,0.0,50,270.0,158.4,111.6,Website,Card,New
+ORD-10163,2025-05-30,Eastern Cape,Electronics,Smartphone,1,6999,0.2,75,5674.2,4389.68,1284.52,Website,Instant EFT,New
+ORD-10164,2025-05-29,Eastern Cape,Electronics,Laptop,4,12999,0.05,0,49396.2,30916.41,18479.79,Mobile App,Cash on Delivery,Returning
+ORD-10165,2025-06-02,Gauteng,Fashion,T-shirt,5,249,0.2,99,1095.0,713.39,381.61,Mobile App,Instant EFT,Returning
+ORD-10166,2025-10-25,KwaZulu-Natal,Sports & Outdoors,Dumbbell Set,1,799,0.0,75,874.0,471.39,402.61,Marketplace,Digital Wallet,Returning
+ORD-10167,2025-04-28,Western Cape,Home & Kitchen,Air Fryer,2,1799,0.05,50,3468.1,1989.98,1478.12,Website,Cash on Delivery,New
+ORD-10168,2025-03-02,Gauteng,Sports & Outdoors,Dumbbell Set,1,799,0.0,50,849.0,452.25,396.75,Mobile App,Instant EFT,New
+ORD-10169,2025-05-03,KwaZulu-Natal,Fashion,T-shirt,1,249,0.05,75,311.55,158.27,153.28,Website,Cash on Delivery,New
+ORD-10170,2025-01-09,Western Cape,Electronics,Wireless Headphones,3,899,0.15,50,2342.45,1507.65,834.8,Website,Card,Returning
+ORD-10171,2025-02-08,Gauteng,Beauty,Skincare Set,2,549,0.2,50,928.4,635.03,293.37,Mobile App,Card,Returning
+ORD-10172,2025-02-02,Gauteng,Fashion,T-shirt,2,249,0.0,75,573.0,363.91,209.09,Mobile App,Instant EFT,Returning
+ORD-10173,2025-10-09,Eastern Cape,Electronics,Bluetooth Speaker,2,699,0.0,50,1448.0,791.17,656.83,Website,Card,Returning
+ORD-10174,2025-09-21,Limpopo,Books,Fiction Novel,1,220,0.15,0,187.0,158.04,28.96,Website,Digital Wallet,Returning
+ORD-10175,2025-09-12,Free State,Sports & Outdoors,Running Shoes,2,1399,0.0,50,2848.0,1870.96,977.04,Marketplace,Instant EFT,Returning
+ORD-10176,2025-06-18,Gauteng,Beauty,Body Lotion,1,159,0.1,50,193.1,122.76,70.34,Marketplace,Card,Returning
+ORD-10177,2025-09-19,Eastern Cape,Fashion,Handbag,1,799,0.0,99,898.0,494.05,403.95,Marketplace,Cash on Delivery,New
+ORD-10178,2025-02-28,Mpumalanga,Electronics,Wireless Headphones,2,899,0.15,0,1528.3,976.29,552.01,Website,Instant EFT,Returning
+ORD-10179,2025-11-25,Eastern Cape,Fashion,Denim Jeans,1,599,0.1,50,589.1,442.73,146.37,Website,Card,Returning
+ORD-10180,2025-07-02,Western Cape,Books,Programming Book,2,650,0.0,0,1300.0,908.39,391.61,Marketplace,Instant EFT,New
+ORD-10181,2025-12-09,Gauteng,Fashion,Jacket,1,999,0.0,75,1074.0,616.55,457.45,Mobile App,Card,New
+ORD-10182,2025-02-25,KwaZulu-Natal,Electronics,Wireless Headphones,1,899,0.0,50,949.0,591.47,357.53,Mobile App,Card,Returning
+ORD-10183,2025-07-01,KwaZulu-Natal,Electronics,Smart Watch,1,1899,0.0,0,1899.0,1284.4,614.6,Website,Cash on Delivery,Returning
+ORD-10184,2025-09-12,Limpopo,Fashion,Jacket,3,999,0.05,50,2897.15,1984.66,912.49,Marketplace,Digital Wallet,New
+ORD-10185,2025-06-30,Gauteng,Fashion,Sneakers,1,1199,0.0,99,1298.0,771.52,526.48,Marketplace,Card,Returning
+ORD-10186,2025-06-12,Gauteng,Electronics,Bluetooth Speaker,4,699,0.0,99,2895.0,1819.15,1075.85,Mobile App,Card,Returning
+ORD-10187,2025-03-02,Free State,Fashion,Handbag,3,799,0.0,50,2447.0,1855.03,591.97,Website,Cash on Delivery,Returning
+ORD-10188,2025-05-20,Gauteng,Fashion,Jacket,1,999,0.0,75,1074.0,587.92,486.08,Website,Instant EFT,New
+ORD-10189,2025-03-29,Western Cape,Fashion,Denim Jeans,1,599,0.0,99,698.0,364.84,333.16,Marketplace,Instant EFT,New
+ORD-10190,2025-04-21,Gauteng,Home & Kitchen,Blender,1,699,0.0,99,798.0,473.71,324.29,Mobile App,Card,Returning
+ORD-10191,2025-09-07,Eastern Cape,Beauty,Makeup Kit,1,499,0.0,75,574.0,261.31,312.69,Mobile App,Instant EFT,New
+ORD-10192,2025-08-19,North West,Fashion,Handbag,1,799,0.0,0,799.0,455.56,343.44,Website,Card,New
+ORD-10193,2025-08-10,Western Cape,Fashion,Handbag,1,799,0.0,99,898.0,608.37,289.63,Website,Card,Returning
+ORD-10194,2025-05-13,Western Cape,Home & Kitchen,Coffee Maker,1,1299,0.1,50,1219.1,934.48,284.62,Mobile App,Cash on Delivery,Returning
+ORD-10195,2025-12-17,Limpopo,Fashion,Sneakers,1,1199,0.2,0,959.2,863.58,95.62,Mobile App,Card,Returning
+ORD-10196,2025-02-01,Limpopo,Home & Kitchen,Desk Lamp,3,399,0.0,50,1247.0,704.98,542.02,Website,Card,New
+ORD-10197,2025-05-06,Western Cape,Fashion,Sneakers,1,1199,0.15,50,1069.15,703.71,365.44,Website,Card,Returning
+ORD-10198,2025-02-13,Western Cape,Electronics,Bluetooth Speaker,1,699,0.05,99,763.05,506.1,256.95,Website,Cash on Delivery,New
+ORD-10199,2025-05-04,Free State,Sports & Outdoors,Yoga Mat,2,299,0.0,99,697.0,328.87,368.13,Marketplace,Instant EFT,New
+ORD-10200,2025-12-18,KwaZulu-Natal,Beauty,Skincare Set,1,549,0.05,0,521.55,380.11,141.44,Marketplace,Card,Returning
+ORD-10201,2025-05-14,Gauteng,Books,Business Book,1,420,0.0,0,420.0,229.77,190.23,Mobile App,Cash on Delivery,Returning
+ORD-10202,2025-11-28,Northern Cape,Fashion,Handbag,3,799,0.05,99,2376.15,1836.94,539.21,Marketplace,Card,New
+ORD-10203,2025-06-30,Gauteng,Fashion,T-shirt,1,249,0.0,0,249.0,131.99,117.01,Marketplace,Card,Returning
+ORD-10204,2025-09-13,KwaZulu-Natal,Fashion,Jacket,2,999,0.0,0,1998.0,1205.28,792.72,Marketplace,Cash on Delivery,Returning
+ORD-10205,2025-06-16,Western Cape,Home & Kitchen,Bedding Set,1,899,0.0,0,899.0,614.02,284.98,Website,Card,New
+ORD-10206,2025-04-08,Western Cape,Fashion,Denim Jeans,2,599,0.1,50,1128.2,906.34,221.86,Website,Instant EFT,Returning
+ORD-10207,2025-10-06,Limpopo,Electronics,Smart Watch,2,1899,0.2,0,3038.4,2717.07,321.33,Mobile App,Card,Returning
+ORD-10208,2025-12-20,Western Cape,Beauty,Hair Dryer,3,699,0.05,99,2091.15,1110.3,980.85,Mobile App,Cash on Delivery,Returning
+ORD-10209,2025-04-07,KwaZulu-Natal,Electronics,Wireless Headphones,2,899,0.0,0,1798.0,978.71,819.29,Website,Card,Returning
+ORD-10210,2025-10-12,Mpumalanga,Beauty,Body Lotion,1,159,0.0,50,209.0,95.05,113.95,Marketplace,Cash on Delivery,Returning
+ORD-10211,2025-04-06,Gauteng,Beauty,Makeup Kit,1,499,0.1,50,499.1,316.06,183.04,Marketplace,Cash on Delivery,Returning
+ORD-10212,2025-09-19,Western Cape,Home & Kitchen,Air Fryer,1,1799,0.05,50,1759.05,1020.0,739.05,Marketplace,Digital Wallet,New
+ORD-10213,2025-10-15,Western Cape,Fashion,Denim Jeans,3,599,0.05,50,1757.15,971.95,785.2,Marketplace,Card,New
+ORD-10214,2025-06-14,Gauteng,Books,Programming Book,1,650,0.0,50,700.0,477.72,222.28,Mobile App,Instant EFT,Returning
+ORD-10215,2025-09-26,Gauteng,Fashion,Sneakers,3,1199,0.0,0,3597.0,2551.17,1045.83,Mobile App,Card,New
+ORD-10216,2025-04-10,Gauteng,Beauty,Makeup Kit,1,499,0.15,0,424.15,370.23,53.92,Marketplace,Card,New
+ORD-10217,2025-01-29,Gauteng,Home & Kitchen,Blender,3,699,0.05,75,2067.15,1118.65,948.5,Mobile App,Digital Wallet,New
+ORD-10218,2025-02-05,Western Cape,Sports & Outdoors,Dumbbell Set,2,799,0.1,50,1488.2,1023.01,465.19,Website,Card,New
+ORD-10219,2025-06-13,Western Cape,Fashion,T-shirt,1,249,0.0,75,324.0,184.36,139.64,Marketplace,Instant EFT,New
+ORD-10220,2025-11-26,Gauteng,Electronics,Smartphone,1,6999,0.0,75,7074.0,3770.25,3303.75,Mobile App,Digital Wallet,New
+ORD-10221,2025-02-16,KwaZulu-Natal,Beauty,Body Lotion,1,159,0.05,0,151.05,105.63,45.42,Marketplace,Card,New
+ORD-10222,2025-06-16,KwaZulu-Natal,Sports & Outdoors,Running Shoes,3,1399,0.15,50,3617.45,2542.31,1075.14,Marketplace,Card,Returning
+ORD-10223,2025-09-14,North West,Beauty,Body Lotion,1,159,0.05,50,201.05,85.47,115.58,Mobile App,Card,New
+ORD-10224,2025-03-15,North West,Electronics,Bluetooth Speaker,1,699,0.1,0,629.1,489.22,139.88,Website,Digital Wallet,Returning
+ORD-10225,2025-09-21,KwaZulu-Natal,Beauty,Skincare Set,2,549,0.05,75,1118.1,760.62,357.48,Website,Instant EFT,Returning
+ORD-10226,2025-04-22,Western Cape,Beauty,Body Lotion,5,159,0.0,50,845.0,423.54,421.46,Website,Instant EFT,Returning
+ORD-10227,2025-10-23,Western Cape,Home & Kitchen,Blender,2,699,0.1,50,1308.2,947.3,360.9,Mobile App,Cash on Delivery,Returning
+ORD-10228,2025-07-31,Gauteng,Fashion,Jacket,2,999,0.15,0,1698.3,1420.27,278.03,Mobile App,Card,Returning
+ORD-10229,2025-07-19,Limpopo,Home & Kitchen,Desk Lamp,1,399,0.0,50,449.0,212.71,236.29,Marketplace,Cash on Delivery,Returning
+ORD-10230,2025-03-06,Gauteng,Electronics,Laptop,1,12999,0.2,50,10449.2,9516.44,932.76,Mobile App,Card,New
+ORD-10231,2025-06-19,Western Cape,Beauty,Body Lotion,1,159,0.05,99,250.05,119.21,130.84,Marketplace,Card,New
+ORD-10232,2025-11-09,KwaZulu-Natal,Home & Kitchen,Desk Lamp,1,399,0.1,99,458.1,293.5,164.6,Mobile App,Card,Returning
+ORD-10233,2025-01-08,Gauteng,Electronics,Laptop,4,12999,0.05,0,49396.2,28345.92,21050.28,Mobile App,Card,Returning
+ORD-10234,2025-10-04,Gauteng,Sports & Outdoors,Water Bottle,1,149,0.0,50,199.0,91.74,107.26,Mobile App,Card,New
+ORD-10235,2025-06-29,KwaZulu-Natal,Books,Fiction Novel,4,220,0.15,75,823.0,615.59,207.41,Marketplace,Instant EFT,Returning
+ORD-10236,2025-09-20,Gauteng,Books,Programming Book,2,650,0.1,50,1220.0,823.7,396.3,Website,Card,Returning
+ORD-10237,2025-08-31,Western Cape,Electronics,Wireless Headphones,1,899,0.2,50,769.2,584.18,185.02,Website,Card,New
+ORD-10238,2025-06-07,KwaZulu-Natal,Books,Fiction Novel,1,220,0.1,0,198.0,149.73,48.27,Website,Card,Returning
+ORD-10239,2025-04-23,Eastern Cape,Beauty,Perfume,2,899,0.0,99,1897.0,942.35,954.65,Website,Card,Returning
+ORD-10240,2025-08-17,KwaZulu-Natal,Beauty,Hair Dryer,3,699,0.05,0,1992.15,1595.41,396.74,Mobile App,Instant EFT,Returning
+ORD-10241,2025-02-21,Gauteng,Sports & Outdoors,Running Shoes,1,1399,0.0,50,1449.0,873.84,575.16,Mobile App,Card,New
+ORD-10242,2025-08-02,Limpopo,Sports & Outdoors,Yoga Mat,2,299,0.0,50,648.0,457.5,190.5,Website,Digital Wallet,New
+ORD-10243,2025-02-04,Free State,Fashion,Handbag,1,799,0.1,0,719.1,553.85,165.25,Website,Card,Returning
+ORD-10244,2025-08-26,Western Cape,Sports & Outdoors,Camping Tent,3,2499,0.05,0,7122.15,5576.5,1545.65,Mobile App,Card,Returning
+ORD-10245,2025-08-18,Limpopo,Sports & Outdoors,Running Shoes,4,1399,0.0,50,5646.0,3408.39,2237.61,Marketplace,Instant EFT,Returning
+ORD-10246,2025-01-31,Gauteng,Electronics,Bluetooth Speaker,1,699,0.05,50,714.05,447.88,266.17,Marketplace,Instant EFT,Returning
+ORD-10247,2025-10-04,Gauteng,Sports & Outdoors,Running Shoes,2,1399,0.1,99,2617.2,1985.59,631.61,Mobile App,Cash on Delivery,New
+ORD-10248,2025-06-01,Limpopo,Beauty,Skincare Set,3,549,0.2,50,1367.6,1253.38,114.22,Website,Cash on Delivery,Returning
+ORD-10249,2025-10-15,Western Cape,Home & Kitchen,Bedding Set,1,899,0.15,50,814.15,655.83,158.32,Website,Card,New
+ORD-10250,2025-01-16,North West,Electronics,Wireless Headphones,2,899,0.0,50,1848.0,1207.03,640.97,Mobile App,Card,Returning
+ORD-10251,2025-03-07,Western Cape,Home & Kitchen,Blender,2,699,0.0,75,1473.0,830.67,642.33,Marketplace,Cash on Delivery,New
+ORD-10252,2025-06-30,Eastern Cape,Electronics,Bluetooth Speaker,2,699,0.0,99,1497.0,1085.69,411.31,Mobile App,Digital Wallet,Returning
+ORD-10253,2025-03-10,Mpumalanga,Electronics,Bluetooth Speaker,1,699,0.0,50,749.0,511.11,237.89,Marketplace,Instant EFT,Returning
+ORD-10254,2025-05-01,Eastern Cape,Fashion,Handbag,4,799,0.0,0,3196.0,1869.39,1326.61,Website,Instant EFT,Returning
+ORD-10255,2025-08-30,Gauteng,Sports & Outdoors,Water Bottle,2,149,0.2,75,313.4,182.49,130.91,Website,Instant EFT,Returning
+ORD-10256,2025-02-22,Western Cape,Electronics,Smartphone,2,6999,0.1,0,12598.2,8366.29,4231.91,Website,Card,Returning
+ORD-10257,2025-09-05,KwaZulu-Natal,Fashion,Jacket,1,999,0.0,0,999.0,738.81,260.19,Mobile App,Cash on Delivery,Returning
+ORD-10258,2025-02-07,Gauteng,Beauty,Perfume,1,899,0.1,0,809.1,520.14,288.96,Website,Card,Returning
+ORD-10259,2025-03-05,Eastern Cape,Sports & Outdoors,Yoga Mat,3,299,0.1,50,857.3,618.68,238.62,Marketplace,Instant EFT,Returning
+ORD-10260,2025-08-03,North West,Electronics,Wireless Headphones,1,899,0.0,75,974.0,699.12,274.88,Marketplace,Card,Returning
+ORD-10261,2025-10-17,Gauteng,Sports & Outdoors,Running Shoes,1,1399,0.1,0,1259.1,776.67,482.43,Website,Instant EFT,Returning
+ORD-10262,2025-03-04,Gauteng,Electronics,Bluetooth Speaker,2,699,0.0,50,1448.0,1066.8,381.2,Website,Instant EFT,Returning
+ORD-10263,2025-04-20,Western Cape,Sports & Outdoors,Camping Tent,2,2499,0.2,50,4048.4,3481.94,566.46,Marketplace,Instant EFT,Returning
+ORD-10264,2025-12-04,Limpopo,Books,Programming Book,2,650,0.0,50,1350.0,923.09,426.91,Mobile App,Card,New
+ORD-10265,2025-12-28,Gauteng,Electronics,Wireless Headphones,3,899,0.1,50,2477.3,1820.88,656.42,Website,Card,Returning
+ORD-10266,2025-08-01,Western Cape,Books,Programming Book,1,650,0.1,75,660.0,416.62,243.38,Website,Digital Wallet,Returning
+ORD-10267,2025-06-13,Gauteng,Sports & Outdoors,Dumbbell Set,1,799,0.0,75,874.0,550.48,323.52,Mobile App,Cash on Delivery,Returning
+ORD-10268,2025-05-07,Gauteng,Fashion,T-shirt,1,249,0.1,0,224.1,167.54,56.56,Mobile App,Card,New
+ORD-10269,2025-08-12,Gauteng,Electronics,Wireless Headphones,1,899,0.0,75,974.0,687.09,286.91,Mobile App,Cash on Delivery,New
+ORD-10270,2025-08-04,KwaZulu-Natal,Fashion,T-shirt,2,249,0.0,0,498.0,312.68,185.32,Website,Instant EFT,New
+ORD-10271,2025-04-18,Gauteng,Fashion,T-shirt,4,249,0.0,0,996.0,548.6,447.4,Mobile App,Card,New
+ORD-10272,2025-01-09,Gauteng,Fashion,Jacket,1,999,0.05,50,999.05,604.95,394.1,Website,Card,New
+ORD-10273,2025-02-25,KwaZulu-Natal,Electronics,Laptop,4,12999,0.0,75,52071.0,35288.41,16782.59,Website,Card,Returning
+ORD-10274,2025-12-16,Northern Cape,Electronics,Wireless Headphones,5,899,0.0,99,4594.0,2511.8,2082.2,Mobile App,Card,Returning
+ORD-10275,2025-06-02,Northern Cape,Fashion,T-shirt,5,249,0.0,0,1245.0,820.06,424.94,Marketplace,Instant EFT,Returning
+ORD-10276,2025-06-26,Eastern Cape,Fashion,T-shirt,1,249,0.0,99,348.0,129.96,218.04,Marketplace,Card,Returning
+ORD-10277,2025-06-20,Gauteng,Beauty,Makeup Kit,2,499,0.1,75,973.2,572.84,400.36,Mobile App,Card,Returning
+ORD-10278,2025-10-13,KwaZulu-Natal,Sports & Outdoors,Yoga Mat,2,299,0.0,0,598.0,464.36,133.64,Website,Card,New
+ORD-10279,2025-01-24,Gauteng,Sports & Outdoors,Water Bottle,1,149,0.0,99,248.0,83.43,164.57,Website,Cash on Delivery,Returning
+ORD-10280,2025-01-31,Limpopo,Electronics,Wireless Headphones,4,899,0.05,0,3416.2,2724.49,691.71,Website,Card,New
+ORD-10281,2025-04-11,Limpopo,Books,Children's Book,2,180,0.0,50,410.0,204.36,205.64,Mobile App,Card,New
+ORD-10282,2025-06-27,Western Cape,Beauty,Skincare Set,1,549,0.15,75,541.65,387.7,153.95,Mobile App,Cash on Delivery,Returning
+ORD-10283,2025-09-02,Mpumalanga,Home & Kitchen,Desk Lamp,1,399,0.05,50,429.05,224.11,204.94,Website,Card,New
+ORD-10284,2025-06-29,KwaZulu-Natal,Sports & Outdoors,Running Shoes,3,1399,0.0,75,4272.0,2411.69,1860.31,Mobile App,Instant EFT,Returning
+ORD-10285,2025-06-11,Northern Cape,Electronics,Smart Watch,2,1899,0.0,75,3873.0,2084.32,1788.68,Mobile App,Card,Returning
+ORD-10286,2025-12-09,Gauteng,Beauty,Body Lotion,1,159,0.15,75,210.15,121.88,88.27,Mobile App,Instant EFT,New
+ORD-10287,2025-02-28,Gauteng,Fashion,Jacket,1,999,0.1,0,899.1,588.81,310.29,Mobile App,Instant EFT,New
+ORD-10288,2025-07-28,Mpumalanga,Home & Kitchen,Coffee Maker,1,1299,0.1,99,1268.1,913.96,354.14,Website,Card,New
+ORD-10289,2025-07-17,KwaZulu-Natal,Electronics,Smartphone,2,6999,0.0,75,14073.0,10828.92,3244.08,Marketplace,Cash on Delivery,Returning
+ORD-10290,2025-06-22,Western Cape,Home & Kitchen,Air Fryer,4,1799,0.0,75,7271.0,4891.82,2379.18,Marketplace,Card,Returning
+ORD-10291,2025-10-22,Western Cape,Home & Kitchen,Air Fryer,1,1799,0.0,99,1898.0,1110.38,787.62,Mobile App,Card,New
+ORD-10292,2025-04-08,Western Cape,Fashion,Sneakers,1,1199,0.1,75,1154.1,849.04,305.06,Mobile App,Card,Returning
+ORD-10293,2025-12-15,Mpumalanga,Sports & Outdoors,Camping Tent,2,2499,0.05,75,4823.1,3613.75,1209.35,Website,Card,New
+ORD-10294,2025-05-02,Limpopo,Fashion,Denim Jeans,1,599,0.0,99,698.0,443.9,254.1,Mobile App,Digital Wallet,Returning
+ORD-10295,2025-07-18,Free State,Fashion,Handbag,1,799,0.0,0,799.0,614.78,184.22,Website,Card,Returning
+ORD-10296,2025-07-10,Limpopo,Home & Kitchen,Air Fryer,2,1799,0.0,50,3648.0,2109.68,1538.32,Mobile App,Card,Returning
+ORD-10297,2025-11-07,Eastern Cape,Beauty,Skincare Set,2,549,0.0,0,1098.0,665.85,432.15,Mobile App,Card,New
+ORD-10298,2025-06-10,Western Cape,Fashion,Jacket,1,999,0.0,99,1098.0,630.34,467.66,Mobile App,Card,Returning
+ORD-10299,2025-04-14,North West,Electronics,Smart Watch,2,1899,0.1,50,3468.2,2274.5,1193.7,Marketplace,Card,Returning
+ORD-10300,2025-01-08,Gauteng,Books,Programming Book,1,650,0.1,99,684.0,369.06,314.94,Mobile App,Cash on Delivery,Returning
+ORD-10301,2025-05-13,Gauteng,Home & Kitchen,Coffee Maker,1,1299,0.0,99,1398.0,780.89,617.11,Website,Card,New
+ORD-10302,2025-10-29,Northern Cape,Books,Business Book,1,420,0.1,0,378.0,226.77,151.23,Mobile App,Instant EFT,New
+ORD-10303,2025-01-04,KwaZulu-Natal,Books,Study Guide,2,350,0.2,50,610.0,364.79,245.21,Mobile App,Card,Returning
+ORD-10304,2025-11-24,Western Cape,Books,Study Guide,1,350,0.05,75,407.5,260.63,146.87,Website,Card,New
+ORD-10305,2025-07-18,Gauteng,Fashion,Denim Jeans,1,599,0.05,50,619.05,326.14,292.91,Mobile App,Instant EFT,Returning
+ORD-10306,2025-02-21,Gauteng,Books,Programming Book,3,650,0.15,50,1707.5,1015.83,691.67,Marketplace,Instant EFT,Returning
+ORD-10307,2025-04-21,Gauteng,Electronics,Bluetooth Speaker,1,699,0.1,75,704.1,427.96,276.14,Mobile App,Instant EFT,New
+ORD-10308,2025-07-22,Gauteng,Fashion,Sneakers,1,1199,0.0,0,1199.0,875.31,323.69,Marketplace,Cash on Delivery,Returning
+ORD-10309,2025-04-26,Eastern Cape,Electronics,Smartphone,2,6999,0.0,0,13998.0,7761.36,6236.64,Website,Instant EFT,New
+ORD-10310,2025-02-09,Free State,Fashion,T-shirt,1,249,0.0,50,299.0,136.91,162.09,Marketplace,Instant EFT,Returning
+ORD-10311,2025-09-01,KwaZulu-Natal,Fashion,Denim Jeans,3,599,0.0,50,1847.0,951.87,895.13,Marketplace,Instant EFT,New
+ORD-10312,2025-09-03,Limpopo,Electronics,Bluetooth Speaker,1,699,0.05,0,664.05,450.19,213.86,Website,Card,Returning
+ORD-10313,2025-02-13,Western Cape,Electronics,Laptop,3,12999,0.2,75,31272.6,27476.54,3796.06,Website,Digital Wallet,Returning
+ORD-10314,2025-04-13,Eastern Cape,Sports & Outdoors,Yoga Mat,2,299,0.05,0,568.1,353.82,214.28,Website,Card,Returning
+ORD-10315,2025-03-31,Gauteng,Electronics,Bluetooth Speaker,2,699,0.0,75,1473.0,937.42,535.58,Website,Card,New
+ORD-10316,2025-08-29,Western Cape,Home & Kitchen,Blender,5,699,0.1,99,3244.5,2107.43,1137.07,Mobile App,Card,New
+ORD-10317,2025-09-24,Gauteng,Books,Programming Book,1,650,0.0,99,749.0,496.34,252.66,Website,Instant EFT,New
+ORD-10318,2025-09-23,KwaZulu-Natal,Home & Kitchen,Blender,1,699,0.0,50,749.0,365.75,383.25,Mobile App,Card,New
+ORD-10319,2025-12-09,Western Cape,Beauty,Skincare Set,2,549,0.15,0,933.3,840.49,92.81,Website,Cash on Delivery,Returning
+ORD-10320,2025-10-08,Gauteng,Electronics,Bluetooth Speaker,1,699,0.0,50,749.0,458.12,290.88,Website,Instant EFT,Returning
+ORD-10321,2025-04-28,Western Cape,Sports & Outdoors,Running Shoes,1,1399,0.05,75,1404.05,870.32,533.73,Mobile App,Cash on Delivery,Returning
+ORD-10322,2025-02-09,Gauteng,Electronics,Wireless Headphones,1,899,0.0,50,949.0,625.94,323.06,Mobile App,Card,Returning
+ORD-10323,2025-08-13,KwaZulu-Natal,Fashion,Sneakers,2,1199,0.05,75,2353.1,1331.16,1021.94,Website,Card,Returning
+ORD-10324,2025-12-01,Western Cape,Sports & Outdoors,Running Shoes,1,1399,0.15,0,1189.15,1060.45,128.7,Website,Instant EFT,Returning
+ORD-10325,2025-12-22,Western Cape,Books,Programming Book,3,650,0.15,50,1707.5,1492.88,214.62,Mobile App,Card,Returning
+ORD-10326,2025-03-26,Western Cape,Fashion,Denim Jeans,1,599,0.1,99,638.1,323.13,314.97,Marketplace,Card,Returning
+ORD-10327,2025-03-28,Gauteng,Beauty,Hair Dryer,1,699,0.1,75,704.1,457.24,246.86,Mobile App,Digital Wallet,Returning
+ORD-10328,2025-01-14,Gauteng,Home & Kitchen,Blender,1,699,0.05,50,714.05,405.66,308.39,Website,Instant EFT,New
+ORD-10329,2025-02-21,KwaZulu-Natal,Beauty,Makeup Kit,3,499,0.15,0,1272.45,984.21,288.24,Website,Instant EFT,Returning
+ORD-10330,2025-07-22,Gauteng,Sports & Outdoors,Yoga Mat,4,299,0.1,0,1076.4,645.54,430.86,Mobile App,Instant EFT,Returning
+ORD-10331,2025-07-19,KwaZulu-Natal,Fashion,Jacket,1,999,0.05,50,999.05,747.78,251.27,Website,Card,New
+ORD-10332,2025-05-16,Western Cape,Beauty,Perfume,3,899,0.0,0,2697.0,1427.05,1269.95,Marketplace,Instant EFT,Returning
+ORD-10333,2025-04-24,Northern Cape,Beauty,Perfume,4,899,0.0,0,3596.0,2139.37,1456.63,Mobile App,Card,Returning
+ORD-10334,2025-10-30,Eastern Cape,Sports & Outdoors,Water Bottle,2,149,0.0,50,348.0,197.75,150.25,Website,Digital Wallet,Returning
+ORD-10335,2025-06-17,Western Cape,Home & Kitchen,Blender,3,699,0.15,75,1857.45,1547.51,309.94,Marketplace,Instant EFT,Returning
+ORD-10336,2025-10-23,KwaZulu-Natal,Beauty,Hair Dryer,2,699,0.1,75,1333.2,727.86,605.34,Mobile App,Card,Returning
+ORD-10337,2025-12-18,Mpumalanga,Home & Kitchen,Coffee Maker,3,1299,0.1,50,3557.3,2604.49,952.81,Mobile App,Card,Returning
+ORD-10338,2025-04-26,Gauteng,Home & Kitchen,Air Fryer,2,1799,0.05,0,3418.1,2768.15,649.95,Mobile App,Cash on Delivery,Returning
+ORD-10339,2025-03-15,Eastern Cape,Books,Business Book,4,420,0.1,75,1587.0,1101.11,485.89,Mobile App,Card,Returning
+ORD-10340,2025-12-14,Mpumalanga,Electronics,Bluetooth Speaker,1,699,0.05,75,739.05,451.51,287.54,Mobile App,Card,New
+ORD-10341,2025-08-20,Gauteng,Electronics,Wireless Headphones,1,899,0.1,0,809.1,538.44,270.66,Mobile App,Card,Returning
+ORD-10342,2025-04-17,Mpumalanga,Home & Kitchen,Bedding Set,3,899,0.0,99,2796.0,1482.69,1313.31,Website,Card,Returning
+ORD-10343,2025-08-15,Mpumalanga,Sports & Outdoors,Camping Tent,1,2499,0.05,99,2473.05,1704.07,768.98,Website,Cash on Delivery,Returning
+ORD-10344,2025-07-07,KwaZulu-Natal,Beauty,Hair Dryer,2,699,0.15,99,1287.3,902.49,384.81,Website,Digital Wallet,Returning
+ORD-10345,2025-11-27,Mpumalanga,Fashion,Sneakers,1,1199,0.0,75,1274.0,703.5,570.5,Mobile App,Card,Returning
+ORD-10346,2025-04-04,Eastern Cape,Electronics,Smart Watch,3,1899,0.1,75,5202.3,3540.78,1661.52,Website,Cash on Delivery,Returning
+ORD-10347,2025-12-28,Western Cape,Beauty,Perfume,3,899,0.0,99,2796.0,2012.12,783.88,Marketplace,Card,New
+ORD-10348,2025-12-08,Mpumalanga,Books,Business Book,1,420,0.0,99,519.0,218.84,300.16,Website,Instant EFT,New
+ORD-10349,2025-03-07,Gauteng,Electronics,Smart Watch,1,1899,0.05,75,1879.05,1330.4,548.65,Website,Instant EFT,Returning
+ORD-10350,2025-03-02,Western Cape,Electronics,Wireless Headphones,1,899,0.2,75,794.2,623.72,170.48,Mobile App,Card,Returning
+ORD-10351,2025-07-14,KwaZulu-Natal,Sports & Outdoors,Running Shoes,2,1399,0.0,50,2848.0,1883.46,964.54,Website,Digital Wallet,Returning
+ORD-10352,2025-01-17,Gauteng,Sports & Outdoors,Camping Tent,1,2499,0.1,75,2324.1,1414.13,909.97,Mobile App,Card,New
+ORD-10353,2025-04-20,Gauteng,Beauty,Perfume,1,899,0.0,50,949.0,514.96,434.04,Marketplace,Card,New
+ORD-10354,2025-06-08,Gauteng,Electronics,Smartphone,1,6999,0.0,99,7098.0,5259.08,1838.92,Marketplace,Card,New
+ORD-10355,2025-12-20,Eastern Cape,Electronics,Smartphone,1,6999,0.0,75,7074.0,4178.59,2895.41,Website,Instant EFT,New
+ORD-10356,2025-12-29,Western Cape,Sports & Outdoors,Dumbbell Set,3,799,0.0,75,2472.0,1353.01,1118.99,Mobile App,Card,New
+ORD-10357,2025-02-25,Western Cape,Home & Kitchen,Air Fryer,1,1799,0.0,0,1799.0,1216.25,582.75,Marketplace,Instant EFT,Returning
+ORD-10358,2025-11-22,Gauteng,Home & Kitchen,Air Fryer,3,1799,0.0,50,5447.0,4045.97,1401.03,Website,Card,New
+ORD-10359,2025-02-03,Gauteng,Home & Kitchen,Desk Lamp,1,399,0.0,75,474.0,297.48,176.52,Website,Instant EFT,Returning
+ORD-10360,2025-10-01,Eastern Cape,Books,Study Guide,3,350,0.15,99,991.5,675.73,315.77,Marketplace,Cash on Delivery,Returning
+ORD-10361,2025-11-05,KwaZulu-Natal,Home & Kitchen,Blender,1,699,0.1,75,704.1,501.04,203.06,Mobile App,Digital Wallet,New
+ORD-10362,2025-11-22,Free State,Sports & Outdoors,Water Bottle,2,149,0.05,75,358.1,216.62,141.48,Website,Digital Wallet,New
+ORD-10363,2025-03-23,Western Cape,Electronics,Laptop,3,12999,0.05,99,37146.15,23417.26,13728.89,Website,Cash on Delivery,New
+ORD-10364,2025-11-23,Gauteng,Electronics,Wireless Headphones,2,899,0.0,0,1798.0,1064.99,733.01,Mobile App,Card,New
+ORD-10365,2025-02-12,North West,Electronics,Wireless Headphones,1,899,0.0,50,949.0,546.25,402.75,Website,Card,Returning
+ORD-10366,2025-07-09,KwaZulu-Natal,Home & Kitchen,Desk Lamp,4,399,0.2,50,1326.8,1122.24,204.56,Mobile App,Cash on Delivery,Returning
+ORD-10367,2025-06-21,Gauteng,Beauty,Skincare Set,1,549,0.1,99,593.1,422.54,170.56,Marketplace,Card,Returning
+ORD-10368,2025-04-26,Gauteng,Fashion,Handbag,2,799,0.0,50,1648.0,1102.31,545.69,Website,Card,New
+ORD-10369,2025-01-09,KwaZulu-Natal,Beauty,Makeup Kit,1,499,0.0,0,499.0,279.91,219.09,Website,Card,New
+ORD-10370,2025-10-09,KwaZulu-Natal,Home & Kitchen,Bedding Set,4,899,0.1,0,3236.4,2272.78,963.62,Mobile App,Card,Returning
+ORD-10371,2025-05-03,Western Cape,Fashion,Sneakers,2,1199,0.15,0,2038.3,1697.69,340.61,Mobile App,Instant EFT,Returning
+ORD-10372,2025-08-30,KwaZulu-Natal,Fashion,Denim Jeans,1,599,0.15,50,559.15,384.71,174.44,Mobile App,Card,Returning
+ORD-10373,2025-05-30,Gauteng,Fashion,T-shirt,1,249,0.1,75,299.1,168.85,130.25,Website,Instant EFT,Returning
+ORD-10374,2025-05-17,Free State,Home & Kitchen,Blender,2,699,0.1,0,1258.2,860.26,397.94,Website,Card,Returning
+ORD-10375,2025-11-20,Western Cape,Home & Kitchen,Coffee Maker,3,1299,0.0,0,3897.0,2711.29,1185.71,Mobile App,Card,Returning
+ORD-10376,2025-02-04,Western Cape,Books,Business Book,1,420,0.05,50,449.0,240.64,208.36,Website,Instant EFT,Returning
+ORD-10377,2025-09-26,Gauteng,Electronics,Laptop,1,12999,0.0,75,13074.0,9850.59,3223.41,Marketplace,Card,Returning
+ORD-10378,2025-09-30,Eastern Cape,Fashion,Handbag,5,799,0.0,0,3995.0,2225.37,1769.63,Marketplace,Cash on Delivery,Returning
+ORD-10379,2025-05-19,KwaZulu-Natal,Home & Kitchen,Blender,4,699,0.05,0,2656.2,1558.13,1098.07,Website,Card,New
+ORD-10380,2025-04-06,Limpopo,Beauty,Hair Dryer,2,699,0.0,50,1448.0,1024.97,423.03,Mobile App,Cash on Delivery,Returning
+ORD-10381,2025-01-02,KwaZulu-Natal,Home & Kitchen,Desk Lamp,1,399,0.0,75,474.0,252.14,221.86,Website,Instant EFT,Returning
+ORD-10382,2025-12-08,Gauteng,Sports & Outdoors,Water Bottle,1,149,0.15,75,201.65,82.86,118.79,Website,Instant EFT,Returning
+ORD-10383,2025-12-12,North West,Home & Kitchen,Blender,2,699,0.0,75,1473.0,907.86,565.14,Mobile App,Card,New
+ORD-10384,2025-03-29,Gauteng,Electronics,Laptop,1,12999,0.0,0,12999.0,7067.48,5931.52,Mobile App,Card,Returning
+ORD-10385,2025-01-12,Mpumalanga,Fashion,Sneakers,4,1199,0.2,99,3935.8,3674.69,261.11,Mobile App,Card,Returning
+ORD-10386,2025-02-14,Gauteng,Fashion,Jacket,1,999,0.0,0,999.0,648.82,350.18,Mobile App,Card,New
+ORD-10387,2025-01-25,Gauteng,Fashion,Sneakers,4,1199,0.0,0,4796.0,2562.22,2233.78,Mobile App,Card,New
+ORD-10388,2025-10-31,Gauteng,Home & Kitchen,Air Fryer,2,1799,0.0,50,3648.0,1938.16,1709.84,Mobile App,Instant EFT,New
+ORD-10389,2025-11-22,Gauteng,Fashion,Sneakers,5,1199,0.2,0,4796.0,3139.42,1656.58,Website,Card,New
+ORD-10390,2025-02-25,Gauteng,Fashion,Handbag,1,799,0.0,0,799.0,527.33,271.67,Mobile App,Card,Returning
+ORD-10391,2025-09-30,Gauteng,Home & Kitchen,Blender,1,699,0.05,0,664.05,466.19,197.86,Website,Card,Returning
+ORD-10392,2025-03-07,KwaZulu-Natal,Fashion,Sneakers,1,1199,0.0,50,1249.0,904.78,344.22,Mobile App,Card,New
+ORD-10393,2025-05-15,Limpopo,Books,Fiction Novel,2,220,0.05,75,493.0,291.28,201.72,Marketplace,Instant EFT,New
+ORD-10394,2025-08-07,Gauteng,Fashion,T-shirt,1,249,0.15,75,286.65,138.24,148.41,Website,Cash on Delivery,Returning
+ORD-10395,2025-09-20,North West,Home & Kitchen,Bedding Set,1,899,0.0,75,974.0,595.37,378.63,Website,Cash on Delivery,Returning
+ORD-10396,2025-11-16,Western Cape,Sports & Outdoors,Running Shoes,3,1399,0.0,99,4296.0,2950.29,1345.71,Marketplace,Card,Returning
+ORD-10397,2025-01-17,Gauteng,Home & Kitchen,Coffee Maker,3,1299,0.0,50,3947.0,2682.11,1264.89,Mobile App,Digital Wallet,New
+ORD-10398,2025-03-13,Western Cape,Electronics,Wireless Headphones,1,899,0.0,50,949.0,553.84,395.16,Mobile App,Instant EFT,New
+ORD-10399,2025-04-13,Gauteng,Beauty,Skincare Set,2,549,0.15,0,933.3,599.78,333.52,Mobile App,Instant EFT,New
+ORD-10400,2025-04-24,Limpopo,Sports & Outdoors,Running Shoes,1,1399,0.0,75,1474.0,1056.73,417.27,Website,Instant EFT,Returning
+ORD-10401,2025-12-31,Gauteng,Beauty,Hair Dryer,1,699,0.15,99,693.15,457.73,235.42,Website,Cash on Delivery,Returning
+ORD-10402,2025-10-11,Western Cape,Sports & Outdoors,Dumbbell Set,3,799,0.05,99,2376.15,1444.61,931.54,Mobile App,Card,Returning
+ORD-10403,2025-04-27,Western Cape,Books,Fiction Novel,3,220,0.0,50,710.0,480.21,229.79,Marketplace,Card,Returning
+ORD-10404,2025-12-21,North West,Beauty,Makeup Kit,2,499,0.0,50,1048.0,741.07,306.93,Mobile App,Instant EFT,New
+ORD-10405,2025-07-02,Eastern Cape,Sports & Outdoors,Camping Tent,2,2499,0.0,0,4998.0,3496.13,1501.87,Website,Card,New
+ORD-10406,2025-07-02,Western Cape,Fashion,Denim Jeans,1,599,0.05,0,569.05,452.84,116.21,Mobile App,Card,Returning
+ORD-10407,2025-06-08,Gauteng,Fashion,Denim Jeans,2,599,0.0,0,1198.0,629.0,569.0,Marketplace,Card,Returning
+ORD-10408,2025-02-22,Western Cape,Home & Kitchen,Coffee Maker,1,1299,0.2,75,1114.2,863.11,251.09,Mobile App,Digital Wallet,New
+ORD-10409,2025-12-08,KwaZulu-Natal,Books,Children's Book,4,180,0.1,99,747.0,525.44,221.56,Website,Instant EFT,Returning
+ORD-10410,2025-01-06,Gauteng,Electronics,Smart Watch,1,1899,0.05,75,1879.05,1125.63,753.42,Website,Cash on Delivery,Returning
+ORD-10411,2025-03-05,KwaZulu-Natal,Electronics,Wireless Headphones,1,899,0.0,75,974.0,641.89,332.11,Website,Cash on Delivery,New
+ORD-10412,2025-03-25,Eastern Cape,Electronics,Bluetooth Speaker,1,699,0.0,50,749.0,384.1,364.9,Website,Instant EFT,New
+ORD-10413,2025-04-12,KwaZulu-Natal,Electronics,Wireless Headphones,1,899,0.2,50,769.2,503.2,266.0,Mobile App,Card,New
+ORD-10414,2025-02-18,Gauteng,Sports & Outdoors,Camping Tent,2,2499,0.0,0,4998.0,3550.59,1447.41,Mobile App,Card,Returning
+ORD-10415,2025-01-07,Limpopo,Electronics,Laptop,1,12999,0.15,75,11124.15,8369.2,2754.95,Mobile App,Instant EFT,Returning
+ORD-10416,2025-09-05,Western Cape,Beauty,Skincare Set,1,549,0.15,50,516.65,306.87,209.78,Website,Card,Returning
+ORD-10417,2025-12-20,Gauteng,Home & Kitchen,Air Fryer,1,1799,0.0,99,1898.0,1350.68,547.32,Mobile App,Digital Wallet,New
+ORD-10418,2025-02-14,Gauteng,Sports & Outdoors,Water Bottle,2,149,0.05,75,358.1,232.3,125.8,Website,Cash on Delivery,Returning
+ORD-10419,2025-04-19,Western Cape,Sports & Outdoors,Camping Tent,1,2499,0.0,75,2574.0,1304.25,1269.75,Website,Cash on Delivery,New
+ORD-10420,2025-07-04,Western Cape,Home & Kitchen,Desk Lamp,1,399,0.15,99,438.15,270.22,167.93,Website,Digital Wallet,New
+ORD-10421,2025-12-05,Gauteng,Electronics,Wireless Headphones,2,899,0.1,50,1668.2,1256.62,411.58,Website,Card,Returning
+ORD-10422,2025-09-11,Western Cape,Beauty,Skincare Set,5,549,0.0,50,2795.0,2098.27,696.73,Website,Card,Returning
+ORD-10423,2025-10-07,KwaZulu-Natal,Home & Kitchen,Desk Lamp,1,399,0.1,75,434.1,296.04,138.06,Website,Instant EFT,Returning
+ORD-10424,2025-08-01,Western Cape,Sports & Outdoors,Camping Tent,2,2499,0.05,0,4748.1,3562.46,1185.64,Website,Card,Returning
+ORD-10425,2025-06-02,Mpumalanga,Books,Children's Book,4,180,0.0,0,720.0,379.07,340.93,Mobile App,Cash on Delivery,New
+ORD-10426,2025-03-14,KwaZulu-Natal,Sports & Outdoors,Yoga Mat,1,299,0.0,99,398.0,215.03,182.97,Mobile App,Card,Returning
+ORD-10427,2025-11-12,Mpumalanga,Home & Kitchen,Bedding Set,1,899,0.0,75,974.0,690.05,283.95,Mobile App,Card,Returning
+ORD-10428,2025-10-21,Gauteng,Home & Kitchen,Desk Lamp,2,399,0.0,75,873.0,439.47,433.53,Mobile App,Instant EFT,Returning
+ORD-10429,2025-01-10,Western Cape,Home & Kitchen,Bedding Set,1,899,0.0,75,974.0,507.14,466.86,Website,Instant EFT,New
+ORD-10430,2025-09-19,Eastern Cape,Electronics,Wireless Headphones,4,899,0.0,50,3646.0,2657.17,988.83,Mobile App,Card,New
+ORD-10431,2025-01-31,North West,Fashion,Jacket,2,999,0.05,75,1973.1,1225.63,747.47,Website,Cash on Delivery,Returning
+ORD-10432,2025-09-27,Western Cape,Electronics,Wireless Headphones,3,899,0.0,0,2697.0,1593.97,1103.03,Mobile App,Cash on Delivery,Returning
+ORD-10433,2025-10-29,Western Cape,Home & Kitchen,Bedding Set,1,899,0.15,75,839.15,502.69,336.46,Website,Card,New
+ORD-10434,2025-02-17,Gauteng,Beauty,Body Lotion,2,159,0.0,0,318.0,216.09,101.91,Website,Instant EFT,New
+ORD-10435,2025-06-08,Gauteng,Home & Kitchen,Coffee Maker,1,1299,0.0,99,1398.0,956.26,441.74,Website,Card,New
+ORD-10436,2025-02-15,Western Cape,Home & Kitchen,Coffee Maker,2,1299,0.1,0,2338.2,1563.53,774.67,Website,Card,New
+ORD-10437,2025-07-27,Mpumalanga,Books,Fiction Novel,1,220,0.0,75,295.0,170.09,124.91,Mobile App,Instant EFT,New
+ORD-10438,2025-12-05,KwaZulu-Natal,Beauty,Skincare Set,2,549,0.0,75,1173.0,691.12,481.88,Website,Instant EFT,New
+ORD-10439,2025-01-30,Western Cape,Fashion,Denim Jeans,1,599,0.0,0,599.0,452.52,146.48,Website,Instant EFT,Returning
+ORD-10440,2025-05-26,Gauteng,Home & Kitchen,Desk Lamp,1,399,0.05,75,454.05,308.12,145.93,Mobile App,Instant EFT,New
+ORD-10441,2025-12-22,Western Cape,Home & Kitchen,Desk Lamp,1,399,0.15,50,389.15,262.84,126.31,Website,Cash on Delivery,New
+ORD-10442,2025-04-20,KwaZulu-Natal,Sports & Outdoors,Camping Tent,5,2499,0.0,50,12545.0,9278.92,3266.08,Website,Card,Returning
+ORD-10443,2025-02-18,Limpopo,Electronics,Smart Watch,2,1899,0.0,0,3798.0,2721.8,1076.2,Website,Card,Returning
+ORD-10444,2025-06-28,Western Cape,Home & Kitchen,Bedding Set,2,899,0.15,50,1578.3,1074.52,503.78,Website,Card,New
+ORD-10445,2025-07-05,Limpopo,Electronics,Smart Watch,1,1899,0.1,75,1784.1,1323.91,460.19,Marketplace,Cash on Delivery,Returning
+ORD-10446,2025-08-30,Gauteng,Home & Kitchen,Air Fryer,3,1799,0.0,0,5397.0,3741.29,1655.71,Mobile App,Instant EFT,Returning
+ORD-10447,2025-04-25,Mpumalanga,Electronics,Wireless Headphones,1,899,0.0,0,899.0,696.55,202.45,Marketplace,Instant EFT,New
+ORD-10448,2025-12-15,Gauteng,Beauty,Perfume,1,899,0.0,0,899.0,641.87,257.13,Mobile App,Card,Returning
+ORD-10449,2025-07-10,Limpopo,Beauty,Perfume,2,899,0.2,0,1438.4,1243.77,194.63,Website,Card,Returning
+ORD-10450,2025-04-15,Eastern Cape,Electronics,Wireless Headphones,2,899,0.05,50,1758.1,1331.7,426.4,Website,Cash on Delivery,New
+ORD-10451,2025-12-17,Gauteng,Sports & Outdoors,Water Bottle,2,149,0.0,99,397.0,207.03,189.97,Mobile App,Cash on Delivery,Returning
+ORD-10452,2025-12-04,Limpopo,Home & Kitchen,Air Fryer,4,1799,0.05,75,6911.2,4121.2,2790.0,Marketplace,Card,Returning
+ORD-10453,2025-07-02,Gauteng,Books,Children's Book,1,180,0.0,99,279.0,124.1,154.9,Website,Instant EFT,Returning
+ORD-10454,2025-01-10,Eastern Cape,Fashion,Jacket,3,999,0.0,50,3047.0,2084.55,962.45,Website,Digital Wallet,Returning
+ORD-10455,2025-08-06,Western Cape,Fashion,Jacket,1,999,0.05,99,1048.05,685.35,362.7,Mobile App,Instant EFT,New
+ORD-10456,2025-07-22,North West,Electronics,Smartphone,2,6999,0.15,0,11898.3,8906.53,2991.77,Website,Card,New
+ORD-10457,2025-02-24,Western Cape,Fashion,T-shirt,1,249,0.0,0,249.0,129.54,119.46,Mobile App,Card,New
+ORD-10458,2025-08-20,Western Cape,Electronics,Smart Watch,1,1899,0.2,50,1569.2,1404.4,164.8,Marketplace,Card,New
+ORD-10459,2025-11-03,Limpopo,Electronics,Smart Watch,1,1899,0.15,0,1614.15,1326.25,287.9,Marketplace,Card,Returning
+ORD-10460,2025-02-08,North West,Fashion,Sneakers,1,1199,0.05,99,1238.05,708.8,529.25,Website,Cash on Delivery,New
+ORD-10461,2025-09-22,Gauteng,Fashion,Handbag,1,799,0.1,0,719.1,597.18,121.92,Website,Card,New
+ORD-10462,2025-02-21,Free State,Electronics,Wireless Headphones,3,899,0.1,50,2477.3,2003.09,474.21,Marketplace,Card,New
+ORD-10463,2025-10-01,Eastern Cape,Home & Kitchen,Blender,2,699,0.15,50,1238.3,917.75,320.55,Website,Instant EFT,Returning
+ORD-10464,2025-06-02,Limpopo,Books,Business Book,1,420,0.0,0,420.0,265.13,154.87,Website,Card,New
+ORD-10465,2025-01-03,Gauteng,Fashion,Jacket,1,999,0.05,50,999.05,672.82,326.23,Marketplace,Instant EFT,New
+ORD-10466,2025-12-19,Western Cape,Electronics,Smart Watch,1,1899,0.05,50,1854.05,1384.58,469.47,Website,Instant EFT,New
+ORD-10467,2025-03-02,Gauteng,Home & Kitchen,Blender,1,699,0.15,75,669.15,487.39,181.76,Website,Card,Returning
+ORD-10468,2025-08-06,Gauteng,Electronics,Laptop,2,12999,0.0,0,25998.0,13765.22,12232.78,Website,Cash on Delivery,New
+ORD-10469,2025-03-08,Western Cape,Home & Kitchen,Coffee Maker,1,1299,0.0,99,1398.0,859.51,538.49,Mobile App,Card,Returning
+ORD-10470,2025-12-07,Western Cape,Books,Children's Book,1,180,0.15,50,203.0,114.12,88.88,Mobile App,Instant EFT,Returning
+ORD-10471,2025-09-27,Gauteng,Beauty,Skincare Set,1,549,0.1,50,544.1,286.34,257.76,Mobile App,Card,New
+ORD-10472,2025-10-21,Gauteng,Fashion,Jacket,1,999,0.0,99,1098.0,671.51,426.49,Mobile App,Card,Returning
+ORD-10473,2025-06-07,Free State,Sports & Outdoors,Yoga Mat,2,299,0.0,0,598.0,459.5,138.5,Mobile App,Instant EFT,New
+ORD-10474,2025-06-20,Gauteng,Electronics,Smartphone,1,6999,0.0,0,6999.0,3723.31,3275.69,Marketplace,Cash on Delivery,Returning
+ORD-10475,2025-08-20,Western Cape,Sports & Outdoors,Water Bottle,1,149,0.05,75,216.55,97.15,119.4,Mobile App,Instant EFT,Returning
+ORD-10476,2025-10-14,Free State,Fashion,T-shirt,1,249,0.0,75,324.0,147.26,176.74,Mobile App,Instant EFT,Returning
+ORD-10477,2025-11-06,KwaZulu-Natal,Beauty,Body Lotion,1,159,0.0,75,234.0,95.06,138.94,Website,Cash on Delivery,Returning
+ORD-10478,2025-01-07,Eastern Cape,Beauty,Hair Dryer,1,699,0.1,0,629.1,523.22,105.88,Website,Card,New
+ORD-10479,2025-08-31,Western Cape,Fashion,T-shirt,1,249,0.0,75,324.0,142.54,181.46,Website,Instant EFT,New
+ORD-10480,2025-02-09,Eastern Cape,Sports & Outdoors,Dumbbell Set,1,799,0.0,0,799.0,473.38,325.62,Marketplace,Card,Returning
+ORD-10481,2025-04-16,Western Cape,Sports & Outdoors,Running Shoes,3,1399,0.1,50,3827.3,2875.73,951.57,Website,Card,New
+ORD-10482,2025-10-30,Western Cape,Electronics,Smartphone,2,6999,0.05,75,13373.1,8689.26,4683.84,Mobile App,Instant EFT,New
+ORD-10483,2025-04-02,Western Cape,Electronics,Bluetooth Speaker,2,699,0.0,75,1473.0,870.11,602.89,Marketplace,Cash on Delivery,New
+ORD-10484,2025-10-18,Northern Cape,Electronics,Laptop,1,12999,0.0,0,12999.0,8470.89,4528.11,Website,Instant EFT,Returning
+ORD-10485,2025-06-18,Mpumalanga,Sports & Outdoors,Camping Tent,1,2499,0.0,99,2598.0,1378.55,1219.45,Marketplace,Cash on Delivery,Returning
+ORD-10486,2025-03-26,Eastern Cape,Electronics,Laptop,1,12999,0.0,75,13074.0,9290.32,3783.68,Website,Digital Wallet,New
+ORD-10487,2025-05-02,KwaZulu-Natal,Books,Programming Book,1,650,0.0,50,700.0,374.52,325.48,Website,Cash on Delivery,Returning
+ORD-10488,2025-07-13,Western Cape,Beauty,Hair Dryer,1,699,0.1,75,704.1,391.42,312.68,Mobile App,Cash on Delivery,New
+ORD-10489,2025-10-07,Western Cape,Beauty,Body Lotion,1,159,0.15,50,185.15,115.78,69.37,Website,Instant EFT,Returning
+ORD-10490,2025-08-10,KwaZulu-Natal,Beauty,Makeup Kit,2,499,0.1,99,997.2,578.07,419.13,Website,Cash on Delivery,New
+ORD-10491,2025-12-07,Gauteng,Sports & Outdoors,Dumbbell Set,1,799,0.1,0,719.1,464.44,254.66,Website,Card,Returning
+ORD-10492,2025-11-13,Gauteng,Fashion,Denim Jeans,1,599,0.0,50,649.0,447.41,201.59,Mobile App,Instant EFT,New
+ORD-10493,2025-10-02,KwaZulu-Natal,Fashion,Sneakers,1,1199,0.1,50,1129.1,673.55,455.55,Marketplace,Digital Wallet,New
+ORD-10494,2025-08-09,Gauteng,Fashion,Jacket,2,999,0.0,99,2097.0,1404.55,692.45,Marketplace,Card,New
+ORD-10495,2025-04-16,Western Cape,Home & Kitchen,Coffee Maker,1,1299,0.0,75,1374.0,934.48,439.52,Website,Instant EFT,New
+ORD-10496,2025-05-31,Gauteng,Electronics,Smartphone,1,6999,0.1,0,6299.1,4607.18,1691.92,Mobile App,Cash on Delivery,Returning
+ORD-10497,2025-02-13,Gauteng,Beauty,Makeup Kit,1,499,0.05,99,573.05,368.45,204.6,Mobile App,Instant EFT,Returning
+ORD-10498,2025-05-17,Mpumalanga,Home & Kitchen,Air Fryer,2,1799,0.05,0,3418.1,1877.94,1540.16,Mobile App,Card,Returning
+ORD-10499,2025-12-05,Mpumalanga,Electronics,Smart Watch,2,1899,0.0,75,3873.0,2212.69,1660.31,Marketplace,Card,Returning
+ORD-10500,2025-06-05,Gauteng,Fashion,Jacket,1,999,0.0,0,999.0,774.09,224.91,Marketplace,Card,Returning
+ORD-10501,2025-02-11,Gauteng,Fashion,Jacket,1,999,0.1,75,974.1,533.89,440.21,Website,Instant EFT,Returning
+ORD-10502,2025-08-26,Gauteng,Electronics,Laptop,1,12999,0.0,50,13049.0,7693.12,5355.88,Marketplace,Instant EFT,Returning
+ORD-10503,2025-12-18,Western Cape,Fashion,Jacket,1,999,0.05,0,949.05,610.39,338.66,Marketplace,Card,Returning
+ORD-10504,2025-11-13,Eastern Cape,Electronics,Smartphone,2,6999,0.0,75,14073.0,8794.12,5278.88,Website,Digital Wallet,Returning
+ORD-10505,2025-04-11,Free State,Fashion,Handbag,3,799,0.0,75,2472.0,1647.46,824.54,Website,Digital Wallet,Returning
+ORD-10506,2025-06-15,Limpopo,Sports & Outdoors,Dumbbell Set,2,799,0.0,50,1648.0,899.39,748.61,Website,Instant EFT,Returning
+ORD-10507,2025-07-13,Gauteng,Home & Kitchen,Blender,1,699,0.05,99,763.05,472.79,290.26,Mobile App,Digital Wallet,New
+ORD-10508,2025-04-01,Limpopo,Electronics,Bluetooth Speaker,2,699,0.05,50,1378.1,742.18,635.92,Website,Card,Returning
+ORD-10509,2025-04-09,Western Cape,Electronics,Smart Watch,5,1899,0.0,99,9594.0,6171.84,3422.16,Website,Card,Returning
+ORD-10510,2025-03-28,Gauteng,Electronics,Bluetooth Speaker,1,699,0.15,99,693.15,423.67,269.48,Mobile App,Instant EFT,New
+ORD-10511,2025-12-30,Mpumalanga,Sports & Outdoors,Camping Tent,4,2499,0.0,0,9996.0,5361.04,4634.96,Mobile App,Card,Returning
+ORD-10512,2025-09-30,Gauteng,Fashion,Jacket,2,999,0.0,0,1998.0,1254.6,743.4,Website,Digital Wallet,Returning
+ORD-10513,2025-11-03,KwaZulu-Natal,Beauty,Hair Dryer,2,699,0.0,75,1473.0,743.99,729.01,Website,Cash on Delivery,Returning
+ORD-10514,2025-10-26,Gauteng,Electronics,Smartphone,1,6999,0.0,50,7049.0,3645.32,3403.68,Mobile App,Instant EFT,Returning
+ORD-10515,2025-12-17,Eastern Cape,Electronics,Wireless Headphones,1,899,0.05,75,929.05,496.09,432.96,Marketplace,Instant EFT,Returning
+ORD-10516,2025-02-08,Eastern Cape,Sports & Outdoors,Water Bottle,5,149,0.0,0,745.0,420.75,324.25,Website,Cash on Delivery,Returning
+ORD-10517,2025-11-18,Gauteng,Fashion,Denim Jeans,1,599,0.0,50,649.0,349.65,299.35,Marketplace,Card,New
+ORD-10518,2025-01-25,Free State,Books,Programming Book,1,650,0.0,0,650.0,355.3,294.7,Website,Card,New
+ORD-10519,2025-06-23,KwaZulu-Natal,Electronics,Laptop,2,12999,0.0,0,25998.0,18928.22,7069.78,Website,Card,New
+ORD-10520,2025-08-05,North West,Fashion,Sneakers,1,1199,0.1,50,1129.1,799.56,329.54,Mobile App,Card,New
+ORD-10521,2025-05-11,Gauteng,Fashion,Sneakers,1,1199,0.0,0,1199.0,879.69,319.31,Mobile App,Instant EFT,New
+ORD-10522,2025-02-23,Western Cape,Electronics,Smartphone,1,6999,0.1,50,6349.1,4415.84,1933.26,Mobile App,Cash on Delivery,Returning
+ORD-10523,2025-03-12,Gauteng,Beauty,Perfume,1,899,0.15,99,863.15,681.81,181.34,Website,Card,New
+ORD-10524,2025-10-29,Western Cape,Books,Fiction Novel,3,220,0.1,50,644.0,466.7,177.3,Marketplace,Card,Returning
+ORD-10525,2025-04-27,Gauteng,Beauty,Makeup Kit,1,499,0.2,75,474.2,331.46,142.74,Website,Card,New
+ORD-10526,2025-04-24,Gauteng,Home & Kitchen,Desk Lamp,1,399,0.0,75,474.0,310.33,163.67,Marketplace,Instant EFT,Returning
+ORD-10527,2025-12-04,Gauteng,Fashion,Handbag,2,799,0.05,75,1593.1,1245.9,347.2,Mobile App,Card,New
+ORD-10528,2025-02-22,Gauteng,Electronics,Wireless Headphones,1,899,0.0,50,949.0,560.05,388.95,Website,Card,Returning
+ORD-10529,2025-12-01,Gauteng,Books,Programming Book,1,650,0.0,0,650.0,362.74,287.26,Mobile App,Cash on Delivery,New
+ORD-10530,2025-12-03,KwaZulu-Natal,Books,Fiction Novel,1,220,0.0,0,220.0,134.87,85.13,Mobile App,Cash on Delivery,New
+ORD-10531,2025-08-07,Limpopo,Beauty,Makeup Kit,3,499,0.0,75,1572.0,894.48,677.52,Website,Card,Returning
+ORD-10532,2025-03-02,Gauteng,Beauty,Makeup Kit,2,499,0.1,75,973.2,687.87,285.33,Website,Digital Wallet,Returning
+ORD-10533,2025-02-26,North West,Books,Study Guide,1,350,0.0,0,350.0,263.92,86.08,Marketplace,Instant EFT,New
+ORD-10534,2025-04-14,Mpumalanga,Books,Fiction Novel,1,220,0.1,99,297.0,116.13,180.87,Marketplace,Card,New
+ORD-10535,2025-07-30,KwaZulu-Natal,Beauty,Hair Dryer,1,699,0.1,75,704.1,505.86,198.24,Website,Cash on Delivery,New
+ORD-10536,2025-02-26,Gauteng,Electronics,Smart Watch,3,1899,0.0,50,5747.0,3536.68,2210.32,Website,Card,Returning
+ORD-10537,2025-06-16,Northern Cape,Fashion,Sneakers,1,1199,0.0,75,1274.0,686.2,587.8,Website,Instant EFT,New
+ORD-10538,2025-02-12,Western Cape,Electronics,Laptop,2,12999,0.1,75,23473.2,15328.13,8145.07,Website,Card,New
+ORD-10539,2025-07-17,Limpopo,Fashion,Jacket,2,999,0.0,50,2048.0,1238.85,809.15,Website,Digital Wallet,New
+ORD-10540,2025-01-08,Western Cape,Beauty,Skincare Set,1,549,0.15,99,565.65,371.27,194.38,Mobile App,Digital Wallet,Returning
+ORD-10541,2025-09-16,Western Cape,Fashion,Handbag,1,799,0.1,99,818.1,447.79,370.31,Website,Cash on Delivery,New
+ORD-10542,2025-01-21,Gauteng,Sports & Outdoors,Camping Tent,3,2499,0.1,50,6797.3,4945.95,1851.35,Marketplace,Card,Returning
+ORD-10543,2025-03-13,Western Cape,Electronics,Wireless Headphones,2,899,0.0,75,1873.0,1024.68,848.32,Marketplace,Instant EFT,New
+ORD-10544,2025-03-05,Gauteng,Beauty,Hair Dryer,1,699,0.0,75,774.0,389.18,384.82,Mobile App,Card,Returning
+ORD-10545,2025-10-31,KwaZulu-Natal,Electronics,Smartphone,1,6999,0.2,0,5599.2,4460.09,1139.11,Website,Instant EFT,New
+ORD-10546,2025-01-20,KwaZulu-Natal,Books,Study Guide,1,350,0.0,99,449.0,262.13,186.87,Website,Card,Returning
+ORD-10547,2025-06-06,Gauteng,Fashion,T-shirt,1,249,0.1,0,224.1,191.91,32.19,Website,Card,Returning
+ORD-10548,2025-08-04,Gauteng,Electronics,Smart Watch,1,1899,0.0,99,1998.0,1166.47,831.53,Mobile App,Card,Returning
+ORD-10549,2025-07-08,Gauteng,Fashion,Handbag,2,799,0.0,0,1598.0,1238.59,359.41,Mobile App,Card,New
+ORD-10550,2025-09-06,Gauteng,Electronics,Smart Watch,1,1899,0.05,75,1879.05,1126.57,752.48,Mobile App,Card,Returning
+ORD-10551,2025-10-21,North West,Fashion,Sneakers,4,1199,0.1,50,4366.4,3540.88,825.52,Website,Cash on Delivery,Returning
+ORD-10552,2025-05-24,Eastern Cape,Fashion,Sneakers,2,1199,0.0,75,2473.0,1620.98,852.02,Website,Digital Wallet,Returning
+ORD-10553,2025-10-30,KwaZulu-Natal,Fashion,Sneakers,2,1199,0.1,50,2208.2,1356.75,851.45,Mobile App,Card,New
+ORD-10554,2025-04-27,KwaZulu-Natal,Sports & Outdoors,Water Bottle,1,149,0.0,50,199.0,81.4,117.6,Mobile App,Card,Returning
+ORD-10555,2025-12-26,Gauteng,Books,Study Guide,2,350,0.0,0,700.0,455.22,244.78,Website,Cash on Delivery,New
+ORD-10556,2025-07-04,Mpumalanga,Fashion,Denim Jeans,1,599,0.2,75,554.2,371.37,182.83,Mobile App,Cash on Delivery,Returning
+ORD-10557,2025-09-26,Western Cape,Beauty,Makeup Kit,4,499,0.05,50,1946.2,1448.49,497.71,Website,Instant EFT,Returning
+ORD-10558,2025-11-16,KwaZulu-Natal,Electronics,Smart Watch,2,1899,0.05,50,3658.1,2499.96,1158.14,Marketplace,Card,Returning
+ORD-10559,2025-10-17,Gauteng,Sports & Outdoors,Dumbbell Set,2,799,0.05,75,1593.1,850.54,742.56,Website,Instant EFT,Returning
+ORD-10560,2025-11-07,Eastern Cape,Fashion,Handbag,2,799,0.05,75,1593.1,859.52,733.58,Website,Card,Returning
+ORD-10561,2025-07-15,Western Cape,Fashion,Jacket,2,999,0.0,0,1998.0,1196.7,801.3,Mobile App,Cash on Delivery,Returning
+ORD-10562,2025-01-16,Western Cape,Electronics,Smart Watch,1,1899,0.0,75,1974.0,1011.23,962.77,Website,Instant EFT,New
+ORD-10563,2025-06-29,KwaZulu-Natal,Fashion,Sneakers,3,1199,0.0,0,3597.0,2276.89,1320.11,Mobile App,Card,Returning
+ORD-10564,2025-03-08,Gauteng,Sports & Outdoors,Camping Tent,1,2499,0.05,99,2473.05,1818.92,654.13,Website,Card,New
+ORD-10565,2025-11-21,Gauteng,Beauty,Makeup Kit,1,499,0.05,0,474.05,375.19,98.86,Website,Card,Returning
+ORD-10566,2025-03-28,KwaZulu-Natal,Sports & Outdoors,Dumbbell Set,2,799,0.15,99,1457.3,899.48,557.82,Website,Instant EFT,Returning
+ORD-10567,2025-03-25,KwaZulu-Natal,Beauty,Perfume,3,899,0.0,0,2697.0,1451.41,1245.59,Website,Instant EFT,Returning
+ORD-10568,2025-04-02,Gauteng,Beauty,Perfume,4,899,0.05,75,3491.2,2142.09,1349.11,Website,Instant EFT,Returning
+ORD-10569,2025-08-23,Gauteng,Sports & Outdoors,Camping Tent,1,2499,0.1,50,2299.1,1568.83,730.27,Website,Card,Returning
+ORD-10570,2025-07-28,North West,Sports & Outdoors,Water Bottle,1,149,0.05,75,216.55,81.51,135.04,Mobile App,Instant EFT,Returning
+ORD-10571,2025-12-13,Gauteng,Sports & Outdoors,Running Shoes,1,1399,0.0,99,1498.0,1018.64,479.36,Mobile App,Card,New
+ORD-10572,2025-06-01,Mpumalanga,Beauty,Body Lotion,1,159,0.15,75,210.15,119.71,90.44,Website,Card,Returning
+ORD-10573,2025-04-14,Gauteng,Books,Children's Book,2,180,0.15,75,381.0,271.15,109.85,Website,Cash on Delivery,Returning
+ORD-10574,2025-01-18,Eastern Cape,Electronics,Smart Watch,1,1899,0.2,50,1569.2,1362.56,206.64,Marketplace,Digital Wallet,New
+ORD-10575,2025-01-03,Eastern Cape,Electronics,Smartphone,1,6999,0.05,99,6748.05,4994.54,1753.51,Website,Card,New
+ORD-10576,2025-05-17,North West,Fashion,T-shirt,1,249,0.0,75,324.0,186.18,137.82,Mobile App,Card,Returning
+ORD-10577,2025-12-04,Gauteng,Home & Kitchen,Coffee Maker,1,1299,0.1,99,1268.1,1011.31,256.79,Mobile App,Cash on Delivery,New
+ORD-10578,2025-07-11,Western Cape,Sports & Outdoors,Running Shoes,1,1399,0.1,50,1309.1,1025.74,283.36,Marketplace,Cash on Delivery,Returning
+ORD-10579,2025-11-23,Eastern Cape,Electronics,Wireless Headphones,3,899,0.05,50,2612.15,1692.7,919.45,Mobile App,Digital Wallet,Returning
+ORD-10580,2025-02-07,KwaZulu-Natal,Beauty,Skincare Set,2,549,0.05,0,1043.1,786.48,256.62,Mobile App,Cash on Delivery,Returning
+ORD-10581,2025-02-04,KwaZulu-Natal,Electronics,Smart Watch,2,1899,0.05,50,3658.1,2379.88,1278.22,Mobile App,Card,New
+ORD-10582,2025-11-01,Eastern Cape,Sports & Outdoors,Camping Tent,2,2499,0.0,0,4998.0,3281.69,1716.31,Website,Card,Returning
+ORD-10583,2025-02-08,Limpopo,Beauty,Body Lotion,1,159,0.05,50,201.05,102.25,98.8,Mobile App,Card,Returning
+ORD-10584,2025-01-19,Gauteng,Fashion,Denim Jeans,1,599,0.0,99,698.0,345.66,352.34,Mobile App,Card,Returning
+ORD-10585,2025-05-28,Gauteng,Beauty,Makeup Kit,3,499,0.0,75,1572.0,978.39,593.61,Website,Card,Returning
+ORD-10586,2025-12-04,KwaZulu-Natal,Fashion,Handbag,2,799,0.0,50,1648.0,1174.26,473.74,Mobile App,Cash on Delivery,Returning
+ORD-10587,2025-09-09,Eastern Cape,Electronics,Smartphone,2,6999,0.0,50,14048.0,9489.53,4558.47,Website,Card,New
+ORD-10588,2025-02-06,Gauteng,Beauty,Skincare Set,1,549,0.0,50,599.0,291.48,307.52,Website,Cash on Delivery,Returning
+ORD-10589,2025-11-02,Gauteng,Electronics,Smart Watch,1,1899,0.2,0,1519.2,1371.19,148.01,Mobile App,Instant EFT,Returning
+ORD-10590,2025-11-04,Gauteng,Sports & Outdoors,Water Bottle,2,149,0.0,75,373.0,190.98,182.02,Marketplace,Card,New
+ORD-10591,2025-10-20,Mpumalanga,Home & Kitchen,Air Fryer,1,1799,0.0,0,1799.0,1059.03,739.97,Marketplace,Card,Returning
+ORD-10592,2025-11-26,KwaZulu-Natal,Sports & Outdoors,Camping Tent,3,2499,0.15,75,6447.45,4487.77,1959.68,Website,Card,New
+ORD-10593,2025-03-29,KwaZulu-Natal,Electronics,Laptop,3,12999,0.15,50,33197.45,22806.51,10390.94,Website,Digital Wallet,New
+ORD-10594,2025-12-24,Gauteng,Home & Kitchen,Desk Lamp,1,399,0.0,75,474.0,222.81,251.19,Mobile App,Cash on Delivery,Returning
+ORD-10595,2025-04-28,Limpopo,Electronics,Laptop,1,12999,0.1,50,11749.1,8307.27,3441.83,Website,Instant EFT,New
+ORD-10596,2025-10-20,Gauteng,Fashion,Denim Jeans,2,599,0.05,0,1138.1,671.42,466.68,Website,Instant EFT,New
+ORD-10597,2025-07-31,Western Cape,Fashion,Handbag,1,799,0.1,50,769.1,425.2,343.9,Website,Instant EFT,Returning
+ORD-10598,2025-10-12,KwaZulu-Natal,Books,Study Guide,5,350,0.0,75,1825.0,1137.9,687.1,Mobile App,Card,New
+ORD-10599,2025-08-18,KwaZulu-Natal,Sports & Outdoors,Camping Tent,2,2499,0.0,50,5048.0,2739.6,2308.4,Website,Card,Returning
+ORD-10600,2025-08-23,Eastern Cape,Books,Business Book,4,420,0.05,99,1695.0,1231.27,463.73,Website,Instant EFT,Returning
